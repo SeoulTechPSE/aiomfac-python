@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased (paper_1 material only)
+
+No code changes. `papers/paper1_viscosity/`: notebook 15 (`build_nb15.py`) recomputes the viscosity of the
+organic-rich liquid of the ambient scenarios S2 and S3 (notebook 06 compositions) with a salt-free liquid, aquorg,
+aquelec and the mole-fraction rule, and, with the ambient data file, the Table 5 offsets for every rule
+(`mixing_rule_results.json`); Supplement Sect. S5 and Table S6 in `make_supplement.py`.
+
 ## v1.3.2 (2026-11)
 
 No code changes (identical to v1.3.1 and to commit 03a5ab2 of `main`). `papers/paper1_viscosity/` is updated: three

@@ -9,6 +9,7 @@ P = json.load(open(NB + "parameter_sensitivity_results.json"))
 O = json.load(open(NB + "oof_tg_results.json"))
 L = json.load(open(NB + "llps_song2012_results.json"))
 OL = json.load(open(NB + "oligomer_surrogate_results.json"))
+MR = json.load(open(NB + "mixing_rule_results.json"))
 LABEL = {"pinyl-diaterpenyl ester": "C17", "pinonyl-pinyl ester": "C19"}
 
 
@@ -93,12 +94,42 @@ _c5 = {c["mfd"]: c["song_model"] - c["ours"] for c in cmp if c["system"] == "C5"
 c5_hi = f"{min(v for m, v in _c5.items() if m >= 0.6):.2f}–{max(v for m, v in _c5.items() if m >= 0.6):.2f}"
 c5_05 = _c5[0.5]
 
+
+def mr_rows():
+    rows = []
+    for r in MR["differences"]:
+        cells = [f"{'0.00' if abs(r[f'mean_diff_{k}']) < 0.005 else pm(r[f'mean_diff_{k}'], 2)} ({r[f'max_abs_diff_{k}']:.2f})"
+                 for k in ("salt_free", "aquorg", "aquelec_molefrac", "salt_free_molefrac")]
+        rows.append(f"| {r['site']} | {r['proxy']} | {r['scenario'].upper()} | {100 * r['as_per_org_plus_as']:.1f} | "
+                    + " | ".join(cells) + " |")
+    return "\n".join(rows)
+
+
+_K4 = ("salt_free", "aquorg", "aquelec_molefrac", "salt_free_molefrac")
+_s2p = [r for r in MR["differences"] if r["proxy"] == "pinic acid" and r["scenario"] == "s2"]
+_rest = [r for r in MR["differences"] if not (r["proxy"] == "pinic acid" and r["scenario"] == "s2")]
+mr_rest_max = max(r[f"max_abs_diff_{k}"] for r in _rest for k in _K4)
+mr_rest_as = max(100 * r["as_per_org_plus_as"] for r in _rest)
+mr_as = (min(100 * r["as_per_org_plus_as"] for r in _s2p), max(100 * r["as_per_org_plus_as"] for r in _s2p))
+_g = [100 * g["as_per_org_plus_as"] for g in MR["grid"] if g["proxy"] == "pinic acid" and g["scenario"] == "s2"]
+mr_as_grid = (min(_g), max(_g))
+
+
+def mr_rng(k):
+    v = [-r[f"mean_diff_{k}"] for r in _s2p]
+    return f"{min(v):.2f}–{max(v):.2f}"
+
+
+def mr_mx(k):
+    return f"{max(r[f'max_abs_diff_{k}'] for r in _s2p):.2f}"
+
+
 TEXT = f"""TITLE: Supplement of: Evaluating a structure-based viscosity pipeline for organic aerosol – machine-learned glass transition temperatures and AIOMFAC-VISC – against laboratory, chamber and ambient measurements
 AUTHOR: Kee-Youn Yoo¹
 AFFIL: ¹Department of Chemical and Biomolecular Engineering, Seoul National University of Science and Technology (SeoulTech), Seoul 01811, Republic of Korea
 AFFIL: Correspondence: Kee-Youn Yoo (kyyoo@seoultech.ac.kr)
 
-This supplement gives the sensitivity of the pipeline to the AIOMFAC interaction parameters (Sect. S1), the details of the out-of-fold T_{{g}} predictions and of the Monte Carlo propagation of T_{{g}} errors (Sect. S2), and the comparison of the phase-equilibrium solver with the calculations and measurements of Song et al. (2012) (Sect. S3). Sections, tables and figures without "S" refer to the main paper. Every number is taken from the result files of notebooks 08 (Sect. S1), 09 (Sect. S2) and 11 (Sect. S3).
+This supplement gives the sensitivity of the pipeline to the AIOMFAC interaction parameters (Sect. S1), the details of the out-of-fold T_{{g}} predictions and of the Monte Carlo propagation of T_{{g}} errors (Sect. S2), the comparison of the phase-equilibrium solver with the calculations and measurements of Song et al. (2012) (Sect. S3), the dimer fraction that minimizes the error of each α-pinene data set (Sect. S4) and the sensitivity of the ambient comparison to the organic–inorganic mixing rule (Sect. S5). Sections, tables and figures without "S" refer to the main paper. Every number is taken from the result files of notebooks 08 (Sect. S1), 09 (Sect. S2), 11 (Sect. S3), 13 (Sect. S4) and 15 (Sect. S5).
 
 # S1 Sensitivity to the AIOMFAC interaction parameters
 
@@ -155,9 +186,20 @@ TABLE: Table S5. Dimer mass fraction f_{{d}} with the lowest MAE for each α-pin
 | Data set | T (K) | Points | RH (%) | G2020, C17 | G2020, C19 | Mole fraction, C17 | Mole fraction, C19 |
 {inv_rows}
 
+# S5 Organic–inorganic mixing rule for the organic-rich liquid of ambient particles
+
+In scenarios S2 and S3 (Sect. 2.4 and 3.4 of the main paper), the viscosity of the organic-rich liquid is computed with the aquelec rule of Lilek and Zuend (2022), with G2020 for the organic part. To test how much this choice matters, the compositions of the organic-rich liquid from notebook 06 were kept and its viscosity was recomputed with four alternatives: a salt-free liquid (ions removed, water and organic renormalized, G2020), the aquorg rule of Lilek and Zuend (2022) with G2020 for the organic part, and the mole-fraction rule that AIOMFAC-web v3.14 reports (Sect. 2.1), applied to the aquelec liquid (ions counted with water) and to the salt-free liquid. The aquelec values reproduce notebook 06 to round-off (below 10^{{−13}} log_{{10}} units). Table S6 gives the difference from aquelec, averaged over the RH range of each site's resolved points (Sect. 2.4); a prediction higher by Δ lowers the mean offset of Table 5 by Δ.
+
+Where the organic-rich liquid holds little salt (S3 for both proxies and S2 for pinonic acid, at most {mr_rest_as:.1f} % of the solute moles as AS), all rules agree to within {mr_rest_max:.2f} log_{{10}} units, and the largest differences come from the mole-fraction rule for the organic itself, not from the salt. For pinic acid in S2, the organic-rich liquid holds {mr_as[0]:.0f}–{mr_as[1]:.0f} % of the solute moles as AS on average over the measured RH ({mr_as_grid[0]:.0f}–{mr_as_grid[1]:.0f} % between 45 and 5 % RH). Here the rules differ: the salt-free liquid is {mr_rng("salt_free")} log_{{10}} units less viscous than the aquelec liquid, the aquorg liquid {mr_rng("aquorg")} (at most {mr_mx("aquorg")}) and the mole-fraction rule with the ions counted as water {mr_rng("aquelec_molefrac")} (at most {mr_mx("aquelec_molefrac")}). With either of the last two rules, the S2 offsets of pinic acid in Table 5 would rise by about one order of magnitude, and S2 would lie about one order of magnitude below S3 instead of within 0.1 of it. Lilek and Zuend (2022) found that aquorg predicts consistently lower viscosities than their other mixing approaches, increasingly so at low RH, and regarded aquelec as the better justified choice. With every rule, the organic-rich liquid has the same composition and viscosity at every OIR (spread below 10^{{−7}} log_{{10}} units), so the predicted independence of OIR does not depend on the mixing rule.
+
+TABLE: Table S6. Difference of the predicted log_{{10}}(η / Pa s) of the organic-rich liquid from the aquelec rule of the main paper, mean over the RH range of each site's resolved points (in parentheses the largest absolute difference). AS: mole percentage of AS among the solutes (organic + AS, salt units) of that liquid. Mean OIR of each site; the organic-rich liquid is the same at every OIR.
+| Site | Proxy | Scenario | AS (%) | Salt-free | Aquorg | Aquelec, mole fraction | Salt-free, mole fraction |
+{mr_rows()}
+
 # References
 
 REF: Armeli Iapichino, G., Peters, J.-H., and Koop, T.: Machine-learning-based prediction of the glass transition temperature of organic compounds using experimental data, ACS Omega, 8, 12298–12309, https://doi.org/10.1021/acsomega.2c08146, 2023.
+REF: Lilek, J. and Zuend, A.: A predictive viscosity model for aqueous electrolytes and mixed organic–inorganic aerosol phases, Atmos. Chem. Phys., 22, 3203–3233, https://doi.org/10.5194/acp-22-3203-2022, 2022.
 REF: Renbaum-Wolff, L., Grayson, J. W., Bateman, A. P., Kuwata, M., Sellier, M., Murray, B. J., Shilling, J. E., Martin, S. T., and Bertram, A. K.: Viscosity of α-pinene secondary organic material and implications for particle growth and reactivity, P. Natl. Acad. Sci. USA, 110, 8014–8019, https://doi.org/10.1073/pnas.1219548110, 2013.
 REF: Song, M., Marcolli, C., Krieger, U. K., Zuend, A., and Peter, T.: Liquid-liquid phase separation and morphology of internally mixed dicarboxylic acids/ammonium sulfate/water particles, Atmos. Chem. Phys., 12, 2691–2712, https://doi.org/10.5194/acp-12-2691-2012, 2012.
 REF: Zhang, Y., Sanchez, M. S., Douet, C., Wang, Y., Bateman, A. P., Gong, Z., Kuwata, M., Renbaum-Wolff, L., Sato, B. B., Liu, P. F., Bertram, A. K., Geiger, F. M., and Martin, S. T.: Changing shapes and implied viscosities of suspended submicron particles, Atmos. Chem. Phys., 15, 7819–7829, https://doi.org/10.5194/acp-15-7819-2015, 2015.
