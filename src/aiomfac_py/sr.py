@@ -92,17 +92,20 @@ def sr_terms(system: SRSystem, T_K: float, x, xn=None, *, solvmixrefnd: bool = F
     if solvmixrefnd:
         psi = psi_t(system, T_K)
         ref = _residual_reference(system, psi, xn, solvmixrefnd)
-    else:                       # psi and the pure-component references depend on T only: cached per system
+    else:                       # psi and the pure-component references depend on T and parA only: cached per system
         cache = system.__dict__.get("_sr_cache")
-        if cache is None:
-            cache = {}
+        if cache is None or not np.array_equal(cache["parA"], system.parA):
+            # parA is a mutable array that callers may change in place (parameter sensitivity, fitting), so the
+            # cache is tied to a snapshot of it and discarded when it no longer matches
+            cache = {"parA": system.parA.copy(), "T": {}}
             object.__setattr__(system, "_sr_cache", cache)
-        hit = cache.get(float(T_K))
+        by_T = cache["T"]
+        hit = by_T.get(float(T_K))
         if hit is None:
             psi = psi_t(system, T_K)
-            hit = cache[float(T_K)] = (psi, _residual_reference(system, psi, xn, False))
-            if len(cache) > 64:
-                cache.pop(next(iter(cache)))
+            hit = by_T[float(T_K)] = (psi, _residual_reference(system, psi, xn, False))
+            if len(by_T) > 64:
+                by_T.pop(next(iter(by_T)))
         psi, ref = hit
     lnR = _residual(system, psi, x)
     lnC, cinf = _combinatorial(system, x, solvmixrefnd)

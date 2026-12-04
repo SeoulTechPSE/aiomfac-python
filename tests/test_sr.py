@@ -67,3 +67,26 @@ def test_peg_system_is_supported_and_flagged():
     assert s.is_peg_system is True
     not_peg = [Component(1, "Water", ((16, 1),))]
     assert build_sr_system(not_peg).is_peg_system is False
+
+
+def test_sr_cache_follows_in_place_parameter_changes():
+    """sr_terms caches psi per temperature; an in-place change of parA (as in a parameter-sensitivity analysis) must
+    not return the cached values computed with the old parameters."""
+    system = _system("0001")
+    pts = parse_dump(REF / "debug_terms" / "debug_terms_0001.txt")
+    p = pts[len(pts) // 2]
+    T, x = p["T_K"][0], p["X"]
+    base = sr_terms(system, T, x).ln_gamma_sr.copy()
+    i, j = np.argwhere(system.parA != 0.0)[0]
+    saved = system.parA[i, j]
+    system.parA[i, j] = saved * 1.1
+    try:
+        changed = sr_terms(system, T, x).ln_gamma_sr.copy()
+    finally:
+        system.parA[i, j] = saved
+    assert not np.allclose(changed, base, rtol=0, atol=1e-14)
+    # the perturbed value equals a computation from scratch with the same perturbation
+    sys2 = _system("0001")
+    sys2.parA[i, j] = saved * 1.1
+    np.testing.assert_allclose(changed, sr_terms(sys2, T, x).ln_gamma_sr, rtol=1e-13, atol=1e-14)
+    np.testing.assert_allclose(sr_terms(system, T, x).ln_gamma_sr, base, rtol=1e-13, atol=1e-14)

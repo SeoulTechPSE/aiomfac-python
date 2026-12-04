@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Fix: `sr_terms` cached psi and the residual reference per temperature only (since the speed-up of the AIOMFAC
+  terms), so an in-place change of `parA` (parameter-sensitivity analyses) silently kept the old values. The cache is
+  now tied to a snapshot of `parA` and discarded when it changes; regression test in `tests/test_sr.py`.
 - `PhaseEquilibrium.tpd_critical` (1e-5), `tpd_critical_dist` (0.1): a near-critical incipient liquid (tiny TPD,
   trial phase close to a current liquid) is not split off; the state is converged with a message. Solver benchmark:
   14 of 21 failed points converge (6 before), converged points unchanged.
