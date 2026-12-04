@@ -1,0 +1,7274 @@
+{
+ "sle": {
+  "Ansan": {
+   "T_K": 300.0,
+   "an_mass_frac": 0.22217299626743361,
+   "drh": 0.5966165161132813,
+   "full_dissolution_rh": 0.7600765991210938,
+   "erh": 0.2611599731445312,
+   "erh_salt": "ammonium_sulfate",
+   "ln_s_crit_as": 3.3657357505694967,
+   "solids_grid": {
+    "0.05": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.10": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.15": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.20": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.25": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.30": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.35": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.40": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.45": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ]
+   }
+  },
+  "Seoul": {
+   "T_K": 290.0,
+   "an_mass_frac": 0.33124116480218,
+   "drh": 0.6338766479492188,
+   "full_dissolution_rh": 0.7449649047851563,
+   "erh": 0.20267425537109374,
+   "erh_salt": "ammonium_sulfate",
+   "ln_s_crit_as": 3.4501337550733933,
+   "solids_grid": {
+    "0.05": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.10": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.15": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.20": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.25": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.30": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.35": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.40": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.45": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ]
+   }
+  },
+  "Beijing": {
+   "T_K": 290.0,
+   "an_mass_frac": 0.4752631435478759,
+   "drh": 0.6338766479492188,
+   "full_dissolution_rh": 0.7025137329101563,
+   "erh": 0.11477264404296876,
+   "erh_salt": "ammonium_sulfate",
+   "ln_s_crit_as": 3.4501337550733933,
+   "solids_grid": {
+    "0.05": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.10": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.15": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.20": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.25": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.30": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.35": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.40": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ],
+    "0.45": [
+     "AS_2AN",
+     "ammonium_sulfate"
+    ]
+   }
+  }
+ },
+ "grid": [
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.05,
+   "s1": 3.9006862068442927,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.391002121484657,
+    "x_org_phase": [
+     0.035683485389915205,
+     0.9495688689749223,
+     0.009831763756774985,
+     0.004915881878387428
+    ],
+    "aw_check": 0.05000000000617404,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.234807811556493e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007565410440257375
+    },
+    "log10_eta_org_phase": 5.373234757366203,
+    "x_org_phase": [
+     0.03592677186272944,
+     0.9629981799636196,
+     0.0007166987824340083,
+     0.00035834939121689384
+    ],
+    "aw_check": 0.05000000000006218,
+    "tpd_min": 0.0,
+    "max_si": 2.523528469522418e-10,
+    "ln_aw_resid": 1.2434497875801753e-12,
+    "log10_eta": 5.373234757366203,
+    "solid_as": true,
+    "frac_as_dissolved": 0.00030666442439044407,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.1,
+   "s1": 2.6248504720602828,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.089425963815287,
+    "x_org_phase": [
+     0.0698510308798203,
+     0.9175222449169574,
+     0.0084178161354816,
+     0.004208908067740665
+    ],
+    "aw_check": 0.10000000000609524,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.09521322303408e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007565341273021487
+    },
+    "log10_eta_org_phase": 5.073865045331735,
+    "x_org_phase": [
+     0.07021220330467785,
+     0.9287201150117705,
+     0.0007117877890345406,
+     0.00035589389451717634
+    ],
+    "aw_check": 0.10000000000006122,
+    "tpd_min": 0.0,
+    "max_si": 2.451061992259085e-10,
+    "ln_aw_resid": 6.119549311733863e-13,
+    "log10_eta": 5.073865045331735,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0003158041829403337,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.15,
+   "s1": 1.6776183039163861,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.793749356016581,
+    "x_org_phase": [
+     0.10270346155399454,
+     0.8861534781895526,
+     0.007428706837635258,
+     0.0037143534188175285
+    ],
+    "aw_check": 0.15000000000600586,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.0039083160081645e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007565263111292249
+    },
+    "log10_eta_org_phase": 4.781488752124796,
+    "x_org_phase": [
+     0.10311691554492784,
+     0.8958195449150688,
+     0.0007090263600024007,
+     0.00035451318000089194
+    ],
+    "aw_check": 0.15000000000006028,
+    "tpd_min": 0.0,
+    "max_si": 2.373985868997508e-10,
+    "ln_aw_resid": 4.0190073491430667e-13,
+    "log10_eta": 4.781488752124796,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0003261324738423234,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.2,
+   "s1": 0.9520118442592475,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.503851657060148,
+    "x_org_phase": [
+     0.13443728335678973,
+     0.8556678223053363,
+     0.006596596225249297,
+     0.0032982981126246868
+    ],
+    "aw_check": 0.20000000000590715,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 2.953570721331289e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007565175027082202
+    },
+    "log10_eta_org_phase": 4.49482963510178,
+    "x_org_phase": [
+     0.13485670326446292,
+     0.8640808260049669,
+     0.0007083138203802808,
+     0.0003541569101899095
+    ],
+    "aw_check": 0.20000000000005935,
+    "tpd_min": 0.0,
+    "max_si": 2.2926109621845825e-10,
+    "ln_aw_resid": 2.9665159217984183e-13,
+    "log10_eta": 4.49482963510178,
+    "solid_as": true,
+    "frac_as_dissolved": 0.00033777192135761184,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.25,
+   "s1": 0.3822482360194329,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.218820297316783,
+    "x_org_phase": [
+     0.1652238254439379,
+     0.8260257336782593,
+     0.005833627251868608,
+     0.0029168136259342787
+    ],
+    "aw_check": 0.25000000000580025,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 2.320099667940667e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007565075814120866
+    },
+    "log10_eta_org_phase": 4.212782407986165,
+    "x_org_phase": [
+     0.16561469358615358,
+     0.8333208881357164,
+     0.0007096121854204436,
+     0.0003548060927096356
+    ],
+    "aw_check": 0.25000000000583933,
+    "tpd_min": 0.0,
+    "max_si": 2.2070935343232456e-08,
+    "ln_aw_resid": 2.3357316081273893e-11,
+    "log10_eta": 4.212782407986165,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0003508819220687234,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.3,
+   "s1": -0.07402185755698276,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.9377644799801446,
+    "x_org_phase": [
+     0.19521243347990447,
+     0.7971229995380976,
+     0.005109711321331959,
+     0.0025548556606659924
+    ],
+    "aw_check": 0.30000000000568455,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.8948620450487397e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007564963931869271
+    },
+    "log10_eta_org_phase": 3.934364163487197,
+    "x_org_phase": [
+     0.19555016696988234,
+     0.803380421314073,
+     0.0007129411440301445,
+     0.0003564705720145449
+    ],
+    "aw_check": 0.30000000000572186,
+    "tpd_min": 0.0,
+    "max_si": 2.117926727052133e-08,
+    "ln_aw_resid": 1.9072965429245414e-11,
+    "log10_eta": 3.934364163487197,
+    "solid_as": true,
+    "frac_as_dissolved": 0.00036566604279421495,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.35,
+   "s1": -0.44524856923963707,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.65986352190703,
+    "x_org_phase": [
+     0.22453477574296493,
+     0.7688176361381395,
+     0.004431725412597111,
+     0.0022158627062985685
+    ],
+    "aw_check": 0.3500000000055616,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.589040010685494e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007564837422371123
+    },
+    "log10_eta_org_phase": 3.6586757067571325,
+    "x_org_phase": [
+     0.22480525515638083,
+     0.7741171776722553,
+     0.0007183781142430703,
+     0.00035918905712081464
+    ],
+    "aw_check": 0.35000000000559517,
+    "tpd_min": 0.0,
+    "max_si": 2.0257380703436745e-08,
+    "ln_aw_resid": 1.5986323376182554e-11,
+    "log10_eta": 3.6586757067571325,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0003823830078790048,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.4,
+   "s1": -0.7512724270433024,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.384305780051057,
+    "x_org_phase": [
+     0.253311782331384,
+     0.7409655698238578,
+     0.0038150985631720145,
+     0.0019075492815860302
+    ],
+    "aw_check": 0.4000000000054307,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.3576584301233652e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007564693790724843
+    },
+    "log10_eta_org_phase": 3.384869597857708,
+    "x_org_phase": [
+     0.2535103094644941,
+     0.7454005959870434,
+     0.0007260630323088243,
+     0.00036303151615354535
+    ],
+    "aw_check": 0.40000000000546093,
+    "tpd_min": 0.0,
+    "max_si": 1.9302552486943902e-08,
+    "ln_aw_resid": 1.3652301511513087e-11,
+    "log10_eta": 3.384869597857708,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0004013624936184429,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.45,
+   "s1": -1.0063916396916497,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.110258553776058,
+    "x_org_phase": [
+     0.28165976889966676,
+     0.7134401655906292,
+     0.003266710339802655,
+     0.0016333551699013484
+    ],
+    "aw_check": 0.450000000005291,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.175781694229272e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0075645298327320495
+    },
+    "log10_eta_org_phase": 3.1121216186920915,
+    "x_org_phase": [
+     0.28178850207451506,
+     0.717107185012744,
+     0.0007362086084945525,
+     0.00036810430424636704
+    ],
+    "aw_check": 0.4500000000053171,
+    "tpd_min": 0.0,
+    "max_si": 1.8319068970096275e-08,
+    "ln_aw_resid": 1.1815770584178154e-11,
+    "log10_eta": 3.1121216186920915,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0004230279027855981,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.05,
+   "s1": 4.361061539077276,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.680088702150105,
+    "x_org_phase": [
+     0.04602291391686713,
+     0.6782093801901372,
+     0.18384513726199703,
+     0.09192256863099846
+    ],
+    "aw_check": 0.050000000344837814,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.896756055141395e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007550230575432045
+    },
+    "log10_eta_org_phase": 5.645900026572011,
+    "x_org_phase": [
+     0.05465604481762962,
+     0.9373683996772554,
+     0.005317037003409908,
+     0.002658518501705035
+    ],
+    "aw_check": 0.05000000000401266,
+    "tpd_min": 0.0,
+    "max_si": 3.314284000022205e-09,
+    "ln_aw_resid": 8.025313746884422e-11,
+    "log10_eta": 5.645900026572011,
+    "solid_as": true,
+    "frac_as_dissolved": 0.002312531762409896,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.1,
+   "s1": 3.0593405440724903,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.218627399385848,
+    "x_org_phase": [
+     0.09068716036045077,
+     0.6595584361653604,
+     0.16650293564945937,
+     0.08325146782472959
+    ],
+    "aw_check": 0.10000000034038077,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.403807458113306e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007549416930373566
+    },
+    "log10_eta_org_phase": 5.1710617600082625,
+    "x_org_phase": [
+     0.10512319446180247,
+     0.8869791154212711,
+     0.00526512674461771,
+     0.0026325633723087763
+    ],
+    "aw_check": 0.10000000000394824,
+    "tpd_min": 0.0,
+    "max_si": 3.167344650445436e-09,
+    "ln_aw_resid": 3.948219529092967e-11,
+    "log10_eta": 5.1710617600082625,
+    "solid_as": true,
+    "frac_as_dissolved": 0.002420046820436894,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.15,
+   "s1": 2.077213172233356,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.758338184433987,
+    "x_org_phase": [
+     0.13384572490962296,
+     0.6376763936966762,
+     0.15231858759580072,
+     0.07615929379790021
+    ],
+    "aw_check": 0.15000000033448918,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 2.2299277979698218e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00754847862955445
+    },
+    "log10_eta_org_phase": 4.718586636600701,
+    "x_org_phase": [
+     0.1521045015683349,
+     0.8400326126628695,
+     0.005241923845863784,
+     0.002620961922931727
+    ],
+    "aw_check": 0.1500000000038764,
+    "tpd_min": 0.0,
+    "max_si": 3.013934032902732e-09,
+    "ln_aw_resid": 2.584266134419977e-11,
+    "log10_eta": 4.718586636600701,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0025440338906749676,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.2,
+   "s1": 1.3160926159412065,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.305734792129845,
+    "x_org_phase": [
+     0.1756920009806172,
+     0.6157960776506289,
+     0.13900794757916932,
+     0.0695039737895845
+    ],
+    "aw_check": 0.2000000003285253,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.6426264792812617e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0075473951323663125
+    },
+    "log10_eta_org_phase": 4.285698779558009,
+    "x_org_phase": [
+     0.19616061210358907,
+     0.7959696442049206,
+     0.005246495794327018,
+     0.00262324789716332
+    ],
+    "aw_check": 0.20000000000379764,
+    "tpd_min": 0.0,
+    "max_si": 2.8539055979548422e-09,
+    "ln_aw_resid": 1.8988144390164052e-11,
+    "log10_eta": 4.285698779558009,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0026872072091156597,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.25,
+   "s1": 0.7130335872198671,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.86519410144095,
+    "x_org_phase": [
+     0.21647648053601684,
+     0.5951824763455403,
+     0.1255606954122954,
+     0.06278034770614747
+    ],
+    "aw_check": 0.2500000003215998,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.2863992093770094e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007546139442443632
+    },
+    "log10_eta_org_phase": 3.8698972389391484,
+    "x_org_phase": [
+     0.23774905999817003,
+     0.7543323503015983,
+     0.0052790598001546205,
+     0.0026395299000769048
+    ],
+    "aw_check": 0.2500000000037121,
+    "tpd_min": 0.0,
+    "max_si": 2.6884237475099937e-09,
+    "ln_aw_resid": 1.484834477594177e-11,
+    "log10_eta": 3.8698972389391484,
+    "solid_as": true,
+    "frac_as_dissolved": 0.002853134075498198,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.3,
+   "s1": 0.226416280604001,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.439614580015909,
+    "x_org_phase": [
+     0.25643719701094636,
+     0.5763574310450735,
+     0.1114702479626534,
+     0.05573512398132674
+    ],
+    "aw_check": 0.300000000314607,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.0486900237083319e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007544675958350368
+    },
+    "log10_eta_org_phase": 3.46901031058002,
+    "x_org_phase": [
+     0.2772518639614166,
+     0.7147366541888082,
+     0.005340987899850422,
+     0.002670493949924773
+    ],
+    "aw_check": 0.30000000000361954,
+    "tpd_min": 0.0,
+    "max_si": 2.5183060498035204e-09,
+    "ln_aw_resid": 1.2065237697811426e-11,
+    "log10_eta": 3.46901031058002,
+    "solid_as": true,
+    "frac_as_dissolved": 0.003046518863581707,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.35,
+   "s1": -0.1722601480397036,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.0303092248546974,
+    "x_org_phase": [
+     0.2957123917827889,
+     0.5590320551638525,
+     0.09683703536890576,
+     0.04841851768445278
+    ],
+    "aw_check": 0.3500000003084955,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 8.814158292125285e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007542957239601923
+    },
+    "log10_eta_org_phase": 3.081123818944195,
+    "x_org_phase": [
+     0.3149957145449112,
+     0.6768518719317957,
+     0.005434942348862352,
+     0.0027174711744306058
+    ],
+    "aw_check": 0.35000000000351955,
+    "tpd_min": 0.0,
+    "max_si": 2.3438602586578483e-09,
+    "ln_aw_resid": 1.0055956067844818e-11,
+    "log10_eta": 3.081123818944195,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0032736303590011864,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.4,
+   "s1": -0.5031521453804314,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 2.6372794633015713,
+    "x_org_phase": [
+     0.3343312680867247,
+     0.5424550489711989,
+     0.08214245529471757,
+     0.04107122764735873
+    ],
+    "aw_check": 0.400000000003024,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 7.559841641580078e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007540919065235341
+    },
+    "log10_eta_org_phase": 2.7045094408090264,
+    "x_org_phase": [
+     0.3512674819817526,
+     0.6403847663519289,
+     0.0055651677775461015,
+     0.0027825838887724445
+    ],
+    "aw_check": 0.4000000000034128,
+    "tpd_min": 0.0,
+    "max_si": 2.165398568787502e-09,
+    "ln_aw_resid": 8.531952921941865e-12,
+    "log10_eta": 2.7045094408090264,
+    "solid_as": true,
+    "frac_as_dissolved": 0.003542954719801291,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 1.149,
+   "rh": 0.45,
+   "s1": -0.7809434409923193,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 2.2597793347782638,
+    "x_org_phase": [
+     0.37225998574710273,
+     0.5258278345994187,
+     0.06794145310231901,
+     0.03397072655115948
+    ],
+    "aw_check": 0.4500000000029596,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.576850175576965e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007538472688234332
+    },
+    "log10_eta_org_phase": 2.337558843051202,
+    "x_org_phase": [
+     0.38632693481573516,
+     0.6050660579857776,
+     0.005738004798991922,
+     0.0028690023994953156
+    ],
+    "aw_check": 0.45000000000329815,
+    "tpd_min": 0.0,
+    "max_si": 1.9850255189579613e-09,
+    "ln_aw_resid": 7.329248319365433e-12,
+    "log10_eta": 2.337558843051202,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0038662189767146404,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.05,
+   "s1": 6.3669550692235655,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.72179062907122,
+    "x_org_phase": [
+     0.03698510510124412,
+     0.9488033288523194,
+     0.009474377364290939,
+     0.004737188682145457
+    ],
+    "aw_check": 0.05000000000321255,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.425082688110706e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0075624913752267466
+    },
+    "log10_eta_org_phase": 6.705288635777248,
+    "x_org_phase": [
+     0.0372588111892682,
+     0.9617392937398574,
+     0.0006679300472494795,
+     0.00033396502362482
+    ],
+    "aw_check": 0.05000000000323273,
+    "tpd_min": 0.0,
+    "max_si": 1.4602357129023247e-08,
+    "ln_aw_resid": 6.465450397286077e-11,
+    "log10_eta": 6.705288635777248,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0006923896775376701,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.1,
+   "s1": 5.681908400001686,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.363971458246907,
+    "x_org_phase": [
+     0.07214833597987043,
+     0.9157354179802806,
+     0.008077497359899303,
+     0.0040387486799496235
+    ],
+    "aw_check": 0.10000000000317891,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.178879381948718e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007562346208261498
+    },
+    "log10_eta_org_phase": 6.350061902433726,
+    "x_org_phase": [
+     0.07255140927746238,
+     0.926456712620244,
+     0.0006612520681957329,
+     0.00033062603409789507
+    ],
+    "aw_check": 0.10000000000319867,
+    "tpd_min": 0.0,
+    "max_si": 1.4212695492732408e-08,
+    "ln_aw_resid": 3.198641351787046e-11,
+    "log10_eta": 6.350061902433726,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0007115720403254182,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.15,
+   "s1": 5.021558535149858,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.015890120803892,
+    "x_org_phase": [
+     0.10575543689190604,
+     0.8835853598904094,
+     0.007106135478456372,
+     0.0035530677392281414
+    ],
+    "aw_check": 0.15000000000313876,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 2.09250394789251e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007562179978821464
+    },
+    "log10_eta_org_phase": 6.005406137462916,
+    "x_org_phase": [
+     0.10621466697689365,
+     0.8927999822829781,
+     0.0006569004934188113,
+     0.00032845024670932066
+    ],
+    "aw_check": 0.15000000000315866,
+    "tpd_min": 0.0,
+    "max_si": 1.3790680181147152e-08,
+    "ln_aw_resid": 2.105782215267027e-11,
+    "log10_eta": 6.005406137462916,
+    "solid_as": true,
+    "frac_as_dissolved": 0.000733537598531827,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.2,
+   "s1": 4.386675784891051,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.6766225603498155,
+    "x_org_phase": [
+     0.13805350969608135,
+     0.8525026550192994,
+     0.00629589018974613,
+     0.003147945094873004
+    ],
+    "aw_check": 0.200000000003093,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.546496264381858e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0075619909094657095
+    },
+    "log10_eta_org_phase": 5.669416362317252,
+    "x_org_phase": [
+     0.1385187641896401,
+     0.8604991883050486,
+     0.0006546983368742828,
+     0.0003273491684370769
+    ],
+    "aw_check": 0.2000000000031124,
+    "tpd_min": 0.0,
+    "max_si": 1.3339727128469647e-08,
+    "ln_aw_resid": 1.556199613617082e-11,
+    "log10_eta": 5.669416362317252,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0007585212232007644,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.25,
+   "s1": 3.777327255207048,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.344735682557327,
+    "x_org_phase": [
+     0.16925178339141306,
+     0.8224094512514641,
+     0.005559176904748574,
+     0.0027795884523742083
+    ],
+    "aw_check": 0.2500000000030425,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.2170042751336041e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007561776546870099
+    },
+    "log10_eta_org_phase": 5.340498585834203,
+    "x_org_phase": [
+     0.16968654789119006,
+     0.8293316298563921,
+     0.0006545481682785386,
+     0.00032727408413922414
+    ],
+    "aw_check": 0.25000000000306105,
+    "tpd_min": 0.0,
+    "max_si": 1.286248133003376e-08,
+    "ln_aw_resid": 1.2244205649381001e-11,
+    "log10_eta": 5.340498585834203,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0007868470965850262,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.3,
+   "s1": 3.193306280469107,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.018939890434356,
+    "x_org_phase": [
+     0.19952826004183244,
+     0.7931749220431372,
+     0.004864545276686993,
+     0.002432272638343395
+    ],
+    "aw_check": 0.30000000000298693,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 9.956480084838404e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007561533661146311
+    },
+    "log10_eta_org_phase": 5.017279873351981,
+    "x_org_phase": [
+     0.1999068643461233,
+     0.79910850534188,
+     0.0006564202079978306,
+     0.0003282101039988297
+    ],
+    "aw_check": 0.3000000000030046,
+    "tpd_min": 0.0,
+    "max_si": 1.2361124152038272e-08,
+    "ln_aw_resid": 1.0015321905143537e-11,
+    "log10_eta": 5.017279873351981,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0008189420161266382,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.35,
+   "s1": 2.6342890300722157,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.698085542296773,
+    "x_org_phase": [
+     0.22903637162578205,
+     0.7646389236918765,
+     0.004216469788227724,
+     0.0021082348941137427
+    ],
+    "aw_check": 0.35000000000292697,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 8.362865955291454e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00756125807959653
+    },
+    "log10_eta_org_phase": 4.698542334549144,
+    "x_org_phase": [
+     0.2293441781947251,
+     0.7696653005483155,
+     0.0006603475046396816,
+     0.00033017375231971885
+    ],
+    "aw_check": 0.35000000000294335,
+    "tpd_min": 0.0,
+    "max_si": 1.1837344021659035e-08,
+    "ln_aw_resid": 8.409717366930636e-12,
+    "log10_eta": 4.698542334549144,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0008553573621142362,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.4,
+   "s1": 2.0999165171359304,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.381082575575479,
+    "x_org_phase": [
+     0.2579137115593907,
+     0.7366435958076986,
+     0.0036284617552739813,
+     0.001814230877636844
+    ],
+    "aw_check": 0.4000000000028619,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 7.154610237591896e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007560944436876033
+    },
+    "log10_eta_org_phase": 4.383172059600225,
+    "x_org_phase": [
+     0.2581458823317965,
+     0.740854477205649,
+     0.0006664269750365491,
+     0.00033321348751811817
+    ],
+    "aw_check": 0.40000000000287717,
+    "tpd_min": 0.0,
+    "max_si": 1.1292537155371818e-08,
+    "ln_aw_resid": 7.192801909639002e-12,
+    "log10_eta": 4.383172059600225,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0008968021112004926,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.45,
+   "s1": 1.5898501717107592,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.066860742439108,
+    "x_org_phase": [
+     0.28628949913412727,
+     0.7090508957060925,
+     0.003106403439853657,
+     0.0015532017199266547
+    ],
+    "aw_check": 0.4500000000027919,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.204259328512762e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007560585808817979
+    },
+    "log10_eta_org_phase": 4.07011668568622,
+    "x_org_phase": [
+     0.2864482136068232,
+     0.7125395470172562,
+     0.0006748262506137195,
+     0.00033741312530667406
+    ],
+    "aw_check": 0.4500000000028054,
+    "tpd_min": 0.0,
+    "max_si": 1.0727757820960804e-08,
+    "ln_aw_resid": 6.2342353501776415e-12,
+    "log10_eta": 4.07011668568622,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0009441912227916243,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.05,
+   "s1": 6.729807507726501,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 7.071242102000822,
+    "x_org_phase": [
+     0.04711750607939204,
+     0.6756772470508041,
+     0.18480349791320258,
+     0.09240174895660129
+    ],
+    "aw_check": 0.05000000018073055,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.6146108328694027e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0075284470305889365
+    },
+    "log10_eta_org_phase": 7.048297423576734,
+    "x_org_phase": [
+     0.05651056043148094,
+     0.9360999879051842,
+     0.004926301108889851,
+     0.002463150554445002
+    ],
+    "aw_check": 0.050000000002087826,
+    "tpd_min": 0.0,
+    "max_si": 1.925485132447946e-09,
+    "ln_aw_resid": 4.175637613457184e-11,
+    "log10_eta": 7.048297423576734,
+    "solid_as": true,
+    "frac_as_dissolved": 0.005191009377978115,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.1,
+   "s1": 5.877177868809533,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.510194035751526,
+    "x_org_phase": [
+     0.09269013238735617,
+     0.6564307965765087,
+     0.16725271402409014,
+     0.08362635701204507
+    ],
+    "aw_check": 0.1000000001786738,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.934774562784014e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007526688601836501
+    },
+    "log10_eta_org_phase": 6.48501883197298,
+    "x_org_phase": [
+     0.1083146173148206,
+     0.8843916160660864,
+     0.004862511079395316,
+     0.002431255539697679
+    ],
+    "aw_check": 0.10000000000205829,
+    "tpd_min": 0.0,
+    "max_si": 1.8433055359867723e-09,
+    "ln_aw_resid": 2.0582646698130702e-11,
+    "log10_eta": 6.48501883197298,
+    "solid_as": true,
+    "frac_as_dissolved": 0.005423368153324882,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.15,
+   "s1": 5.08073514331926,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.959542954804915,
+    "x_org_phase": [
+     0.13657692079521055,
+     0.6340623924313511,
+     0.15290712451562566,
+     0.07645356225781277
+    ],
+    "aw_check": 0.15000000017550857,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.3043226498865579e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007524647477355218
+    },
+    "log10_eta_org_phase": 5.951977875851253,
+    "x_org_phase": [
+     0.15625464698321023,
+     0.8365034391412877,
+     0.004827942583668169,
+     0.0024139712918341168
+    ],
+    "aw_check": 0.15000000000202418,
+    "tpd_min": 0.0,
+    "max_si": 1.75626405085616e-09,
+    "ln_aw_resid": 1.3494538819713853e-11,
+    "log10_eta": 5.951977875851253,
+    "solid_as": true,
+    "frac_as_dissolved": 0.005693082342281834,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.2,
+   "s1": 4.338312607956531,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.424937919388209,
+    "x_org_phase": [
+     0.1790008597388254,
+     0.6117774254974462,
+     0.139481143175819,
+     0.06974057158790946
+    ],
+    "aw_check": 0.20000000017226519,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 9.036615900015477e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007522279957579434
+    },
+    "log10_eta_org_phase": 5.445039482705248,
+    "x_org_phase": [
+     0.20098740700600726,
+     0.7917811771098481,
+     0.004820943922763061,
+     0.0024104719613814597
+    ],
+    "aw_check": 0.20000000000198626,
+    "tpd_min": 0.0,
+    "max_si": 1.6650392453687601e-09,
+    "ln_aw_resid": 9.93116699987695e-12,
+    "log10_eta": 5.445039482705248,
+    "solid_as": true,
+    "frac_as_dissolved": 0.006005926405453374,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.25,
+   "s1": 3.647061263861011,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.910175390710458,
+    "x_org_phase": [
+     0.22024204182343624,
+     0.5908226353095627,
+     0.12595688191133403,
+     0.06297844095566697
+    ],
+    "aw_check": 0.25000000016903773,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.761509130370769e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007519527742353563
+    },
+    "log10_eta_org_phase": 4.960683143255697,
+    "x_org_phase": [
+     0.2430383250427239,
+     0.7496999783638766,
+     0.004841131062266426,
+     0.0024205655311331613
+    ],
+    "aw_check": 0.25000000000194417,
+    "tpd_min": 0.0,
+    "max_si": 1.5702022182484399e-09,
+    "ln_aw_resid": 7.776668198289372e-12,
+    "log10_eta": 4.960683143255697,
+    "solid_as": true,
+    "frac_as_dissolved": 0.006369604125400236,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.3,
+   "s1": 3.004014234251873,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.417726567908442,
+    "x_org_phase": [
+     0.2605658821603504,
+     0.5717230511477235,
+     0.11180737779461754,
+     0.05590368889730871
+    ],
+    "aw_check": 0.3000000001660588,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 5.535294445024874e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007516313352689096
+    },
+    "log10_eta_org_phase": 4.495932064650826,
+    "x_org_phase": [
+     0.28283833927470897,
+     0.7098276888627356,
+     0.004889314575037018,
+     0.0024446572875184247
+    ],
+    "aw_check": 0.3000000000018977,
+    "tpd_min": 0.0,
+    "max_si": 1.4722352503770963e-09,
+    "ln_aw_resid": 6.325828749709217e-12,
+    "log10_eta": 4.495932064650826,
+    "solid_as": true,
+    "frac_as_dissolved": 0.006794353575662905,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.35,
+   "s1": 2.4062808600276577,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.9483186329674256,
+    "x_org_phase": [
+     0.3001304487840358,
+     0.5542047899645979,
+     0.09710984083424427,
+     0.04855492041712205
+    ],
+    "aw_check": 0.35000000016263527,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.6467230063740317e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0075125331379725805
+    },
+    "log10_eta_org_phase": 4.04821952469809,
+    "x_org_phase": [
+     0.3207499345714765,
+     0.6717987077544709,
+     0.004967571782701798,
+     0.002483785891350835
+    ],
+    "aw_check": 0.3500000000018479,
+    "tpd_min": 0.0,
+    "max_si": 1.3715877600350979e-09,
+    "ln_aw_resid": 5.2797766159073944e-12,
+    "log10_eta": 4.04821952469809,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0072938711483032555,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.4,
+   "s1": 1.8511323373922852,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.5011105241567546,
+    "x_org_phase": [
+     0.3389751349827596,
+     0.537524015334602,
+     0.08233389978842567,
+     0.041166949894212726
+    ],
+    "aw_check": 0.4000000001598624,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.9965597498081706e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007508046530687516
+    },
+    "log10_eta_org_phase": 3.615276546579918,
+    "x_org_phase": [
+     0.357086447092599,
+     0.6352943384685159,
+     0.00507947629259016,
+     0.002539738146294948
+    ],
+    "aw_check": 0.40000000000179425,
+    "tpd_min": 0.0,
+    "max_si": 1.2686327821587184e-09,
+    "ln_aw_resid": 4.4855230640905575e-12,
+    "log10_eta": 3.615276546579918,
+    "solid_as": true,
+    "frac_as_dissolved": 0.007886731434951262,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 2.78,
+   "rh": 0.45,
+   "s1": 1.3360445005539894,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.0743894766210222,
+    "x_org_phase": [
+     0.3770695116718471,
+     0.5208807373710935,
+     0.06803316730470628,
+     0.03401658365235302
+    ],
+    "aw_check": 0.4500000001566653,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.481451793518886e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0075026591753385085
+    },
+    "log10_eta_org_phase": 3.1950369215708614,
+    "x_org_phase": [
+     0.39212728708828437,
+     0.6000269086347569,
+     0.005230536184639204,
+     0.002615268092319409
+    ],
+    "aw_check": 0.45000000000173584,
+    "tpd_min": 0.0,
+    "max_si": 1.1637246999374184e-09,
+    "ln_aw_resid": 3.857469899060106e-12,
+    "log10_eta": 3.1950369215708614,
+    "solid_as": true,
+    "frac_as_dissolved": 0.008598616570769177,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.05,
+   "s1": 6.574710582345821,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.721790629073388,
+    "x_org_phase": [
+     0.03698510510080217,
+     0.9488033288556601,
+     0.009474377362358578,
+     0.004737188681179283
+    ],
+    "aw_check": 0.050000000002510335,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 5.020650561959883e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00755949450036479
+    },
+    "log10_eta_org_phase": 6.705288635780254,
+    "x_org_phase": [
+     0.03725881118878236,
+     0.9617392937417466,
+     0.0006679300463139267,
+     0.0003339650231570213
+    ],
+    "aw_check": 0.05000000000252612,
+    "tpd_min": 0.0,
+    "max_si": 1.1410434846981232e-08,
+    "ln_aw_resid": 5.0522253047802224e-11,
+    "log10_eta": 6.705288635780254,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0010883967217969034,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.1,
+   "s1": 6.074273112843139,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.3639714582488,
+    "x_org_phase": [
+     0.07214833597949519,
+     0.9157354179832878,
+     0.008077497358144607,
+     0.004038748679072289
+    ],
+    "aw_check": 0.10000000000248407,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 2.4840574042173102e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007559266306250386
+    },
+    "log10_eta_org_phase": 6.350061902436885,
+    "x_org_phase": [
+     0.07255140927702447,
+     0.9264567126220375,
+     0.000661252067291934,
+     0.00033062603364597803
+    ],
+    "aw_check": 0.10000000000249962,
+    "tpd_min": 0.0,
+    "max_si": 1.1105861591476085e-08,
+    "ln_aw_resid": 2.4996005265620624e-11,
+    "log10_eta": 6.350061902436885,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0011185502920740052,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.15,
+   "s1": 5.575320010065137,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.015890120806047,
+    "x_org_phase": [
+     0.10575543689157833,
+     0.8835853598931688,
+     0.007106135476835241,
+     0.0035530677384176005
+    ],
+    "aw_check": 0.1500000000024527,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.6351364706679306e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00755900500313785
+    },
+    "log10_eta_org_phase": 6.005406137466245,
+    "x_org_phase": [
+     0.1062146669764933,
+     0.8927999822846893,
+     0.0006569004925450056,
+     0.0003284502462724707
+    ],
+    "aw_check": 0.15000000000246794,
+    "tpd_min": 0.0,
+    "max_si": 1.0776052522531998e-08,
+    "ln_aw_resid": 1.6452839091130045e-11,
+    "log10_eta": 6.005406137466245,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0011530788853649058,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.2,
+   "s1": 5.079608747074346,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.676622560352418,
+    "x_org_phase": [
+     0.13805350969578675,
+     0.8525026550218483,
+     0.006295890188243355,
+     0.003147945094121649
+    ],
+    "aw_check": 0.20000000000241697,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.2084777623044829e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007558707796992338
+    },
+    "log10_eta_org_phase": 5.66941636232079,
+    "x_org_phase": [
+     0.1385187641892693,
+     0.8604991883066871,
+     0.0006546983360290207,
+     0.00032734916801453203
+    ],
+    "aw_check": 0.20000000000243237,
+    "tpd_min": 0.0,
+    "max_si": 1.0423640200984963e-08,
+    "ln_aw_resid": 1.2161827100953815e-11,
+    "log10_eta": 5.66941636232079,
+    "solid_as": true,
+    "frac_as_dissolved": 0.001192351705432496,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.25,
+   "s1": 4.588197986958812,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.344735682560414,
+    "x_org_phase": [
+     0.16925178339113942,
+     0.8224094512538255,
+     0.00555917690335682,
+     0.002779588451678368
+    ],
+    "aw_check": 0.2500000000023776,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 9.510392473544016e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0075583708313295035
+    },
+    "log10_eta_org_phase": 5.340498585837988,
+    "x_org_phase": [
+     0.16968654789084184,
+     0.8293316298579673,
+     0.0006545481674606372,
+     0.0003272740837302563
+    ],
+    "aw_check": 0.25000000000239203,
+    "tpd_min": 0.0,
+    "max_si": 1.005069230619604e-08,
+    "ln_aw_resid": 9.568124070824524e-12,
+    "log10_eta": 5.340498585837988,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0012368783481198535,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.3,
+   "s1": 4.101766754852727,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.018939890437922,
+    "x_org_phase": [
+     0.19952826004157023,
+     0.7931749220453305,
+     0.0048645452753995275,
+     0.002432272637699714
+    ],
+    "aw_check": 0.3000000000023342,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 7.780665001178022e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00755798902895079
+    },
+    "log10_eta_org_phase": 5.0172798733560136,
+    "x_org_phase": [
+     0.199906864345792,
+     0.7991085053433988,
+     0.000656420207206173,
+     0.00032821010360298996
+    ],
+    "aw_check": 0.300000000002348,
+    "tpd_min": 0.0,
+    "max_si": 9.658891048092144e-09,
+    "ln_aw_resid": 7.826850279002429e-12,
+    "log10_eta": 5.0172798733560136,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0012873297144425908,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.35,
+   "s1": 3.6207354636240647,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.6980855423008645,
+    "x_org_phase": [
+     0.22903637162552393,
+     0.7646389236939204,
+     0.004216469787037079,
+     0.002108234893518475
+    ],
+    "aw_check": 0.3500000000022871,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.534772722943671e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0075575558306154025
+    },
+    "log10_eta_org_phase": 4.698542334553494,
+    "x_org_phase": [
+     0.22934417819440556,
+     0.7696653005497844,
+     0.0006603475038733482,
+     0.0003301737519366316
+    ],
+    "aw_check": 0.35000000000229986,
+    "tpd_min": 0.0,
+    "max_si": 9.24963708404114e-09,
+    "ln_aw_resid": 6.5711880381513765e-12,
+    "log10_eta": 4.698542334553494,
+    "solid_as": true,
+    "frac_as_dissolved": 0.001344572542480263,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.4,
+   "s1": 3.145325747035075,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.38108257558009,
+    "x_org_phase": [
+     0.25791371155913073,
+     0.7366435958096047,
+     0.0036284617541764348,
+     0.0018142308770881389
+    ],
+    "aw_check": 0.40000000000223634,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 5.590750085104901e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007557062802310226
+    },
+    "log10_eta_org_phase": 4.383172059604861,
+    "x_org_phase": [
+     0.2581458823314843,
+     0.7408544772070735,
+     0.0006664269742947876,
+     0.00033321348714732276
+    ],
+    "aw_check": 0.4000000000022484,
+    "tpd_min": 0.0,
+    "max_si": 8.823886982201046e-09,
+    "ln_aw_resid": 5.620948151374705e-12,
+    "log10_eta": 4.383172059604861,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0014097213027257482,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.45,
+   "s1": 2.6755912502882797,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.066860742444139,
+    "x_org_phase": [
+     0.28628949913386104,
+     0.7090508957078759,
+     0.0031064034388421256,
+     0.0015532017194209717
+    ],
+    "aw_check": 0.45000000000218165,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.8481219039331336e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007556499059643507
+    },
+    "log10_eta_org_phase": 4.070116685691179,
+    "x_org_phase": [
+     0.2864482136065145,
+     0.7125395470186415,
+     0.0006748262498961226,
+     0.0003374131249480054
+    ],
+    "aw_check": 0.45000000000219187,
+    "tpd_min": 0.0,
+    "max_si": 8.383363808706079e-09,
+    "ln_aw_resid": 4.870881475937949e-12,
+    "log10_eta": 4.070116685691179,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0014842142587069545,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.05,
+   "s1": 6.930811900135097,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 7.071242102551885,
+    "x_org_phase": [
+     0.04711750605034978,
+     0.6756772473372752,
+     0.18480349774158342,
+     0.09240174887079171
+    ],
+    "aw_check": 0.0500000001410619,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.727524149927831e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007505978749984991
+    },
+    "log10_eta_org_phase": 7.048297423579629,
+    "x_org_phase": [
+     0.05651056043105077,
+     0.9360999879074692,
+     0.004926301107653378,
+     0.002463150553826693
+    ],
+    "aw_check": 0.050000000001629435,
+    "tpd_min": 0.0,
+    "max_si": 1.5010921672331534e-09,
+    "ln_aw_resid": 3.2588598486427145e-11,
+    "log10_eta": 7.048297423579629,
+    "solid_as": true,
+    "frac_as_dissolved": 0.008159967976983666,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.1,
+   "s1": 6.242448647144633,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.510194036351271,
+    "x_org_phase": [
+     0.09269013236593283,
+     0.656430796842658,
+     0.16725271386093946,
+     0.08362635693046973
+    ],
+    "aw_check": 0.10000000013932794,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 2.9283069302721287e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00750321460119075
+    },
+    "log10_eta_org_phase": 6.485018831975886,
+    "x_org_phase": [
+     0.10831461731448232,
+     0.8843916160681835,
+     0.004862511078222744,
+     0.0024312555391113808
+    ],
+    "aw_check": 0.10000000000160655,
+    "tpd_min": 0.0,
+    "max_si": 1.4386985214276393e-09,
+    "ln_aw_resid": 1.6065371255535865e-11,
+    "log10_eta": 6.485018831975886,
+    "solid_as": true,
+    "frac_as_dissolved": 0.008525222598654042,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.15,
+   "s1": 5.577388587987917,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.9595429554353485,
+    "x_org_phase": [
+     0.13657692078093697,
+     0.6340623926873001,
+     0.1529071243545085,
+     0.07645356217725424
+    ],
+    "aw_check": 0.15000000013700177,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.9503472170612213e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007500006070981109
+    },
+    "log10_eta_org_phase": 5.9519778758542845,
+    "x_org_phase": [
+     0.1562546469829437,
+     0.8365034391432327,
+     0.004827942582549077,
+     0.002413971291274551
+    ],
+    "aw_check": 0.15000000000158004,
+    "tpd_min": 0.0,
+    "max_si": 1.370767083175295e-09,
+    "ln_aw_resid": 1.053357401303856e-11,
+    "log10_eta": 5.9519778758542845,
+    "solid_as": true,
+    "frac_as_dissolved": 0.008949197780556398,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.2,
+   "s1": 4.937517581668328,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.424937920040285,
+    "x_org_phase": [
+     0.1790008597302254,
+     0.6117774257415474,
+     0.1394811430188182,
+     0.06974057150940909
+    ],
+    "aw_check": 0.2000000001344759,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.337293165093456e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007496284466153875
+    },
+    "log10_eta_org_phase": 5.4450394827085296,
+    "x_org_phase": [
+     0.200987407005797,
+     0.7917811771116636,
+     0.004820943921692961,
+     0.002410471960846497
+    ],
+    "aw_check": 0.20000000000155024,
+    "tpd_min": 0.0,
+    "max_si": 1.2995591547326768e-09,
+    "ln_aw_resid": 7.751133068722993e-12,
+    "log10_eta": 5.4450394827085296,
+    "solid_as": true,
+    "frac_as_dissolved": 0.009440970642426704,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.25,
+   "s1": 4.3234513036315825,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.9101753913795765,
+    "x_org_phase": [
+     0.2202420418195355,
+     0.5908226355437226,
+     0.12595688175782782,
+     0.06297844087891388
+    ],
+    "aw_check": 0.2500000001318638,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 9.216603036321658e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0074919581422198765
+    },
+    "log10_eta_org_phase": 4.9606831432592084,
+    "x_org_phase": [
+     0.24303832504255735,
+     0.7496999783655808,
+     0.004841131061241311,
+     0.002420565530620634
+    ],
+    "aw_check": 0.2500000000015175,
+    "tpd_min": 0.0,
+    "max_si": 1.2254664227828727e-09,
+    "ln_aw_resid": 6.070033364835581e-12,
+    "log10_eta": 4.9606831432592084,
+    "solid_as": true,
+    "frac_as_dissolved": 0.01001265108706546,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.3,
+   "s1": 3.735146024752261,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.417726568581797,
+    "x_org_phase": [
+     0.260565882159656,
+     0.5717230513682449,
+     0.1118073776480661,
+     0.05590368882403302
+    ],
+    "aw_check": 0.30000000012937156,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.490139536907691e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007486905306668401
+    },
+    "log10_eta_org_phase": 4.495932064654647,
+    "x_org_phase": [
+     0.2828383392745766,
+     0.7098276888643431,
+     0.0048893145740535665,
+     0.00244465728702677
+    ],
+    "aw_check": 0.3000000000014815,
+    "tpd_min": 0.0,
+    "max_si": 1.1489178775025977e-09,
+    "ln_aw_resid": 4.938494058137621e-12,
+    "log10_eta": 4.495932064654647,
+    "solid_as": true,
+    "frac_as_dissolved": 0.010680332776837524,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.35,
+   "s1": 3.1721703494788915,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.9483186336509024,
+    "x_org_phase": [
+     0.3001304487875467,
+     0.5542047901817675,
+     0.09710984068712387,
+     0.04855492034356191
+    ],
+    "aw_check": 0.3500000001268284,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.773832440463366e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007480963026700609
+    },
+    "log10_eta_org_phase": 4.048219524702175,
+    "x_org_phase": [
+     0.3207499345713697,
+     0.6717987077559947,
+     0.0049675717817571205,
+     0.0024837858908784804
+    ],
+    "aw_check": 0.3500000000014425,
+    "tpd_min": 0.0,
+    "max_si": 1.070265237546053e-09,
+    "ln_aw_resid": 4.121591956618431e-12,
+    "log10_eta": 4.048219524702175,
+    "solid_as": true,
+    "frac_as_dissolved": 0.011465545651781022,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.4,
+   "s1": 2.633856594000171,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.501110524836316,
+    "x_org_phase": [
+     0.3389751349877146,
+     0.5375240155389686,
+     0.08233389964887791,
+     0.041166949824438914
+    ],
+    "aw_check": 0.4000000001243105,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.650429958312884e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00747391033827079
+    },
+    "log10_eta_org_phase": 3.6152765465843197,
+    "x_org_phase": [
+     0.35708644709251053,
+     0.6352943384699669,
+     0.005079476291681617,
+     0.002539738145840773
+    ],
+    "aw_check": 0.40000000000140046,
+    "tpd_min": 0.0,
+    "max_si": 9.897909436507035e-10,
+    "ln_aw_resid": 3.501088308155431e-12,
+    "log10_eta": 3.6152765465843197,
+    "solid_as": true,
+    "frac_as_dissolved": 0.012397487900897484,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "oir": 4.37,
+   "rh": 0.45,
+   "s1": 2.119392730555068,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.0743894773226974,
+    "x_org_phase": [
+     0.3770695116806418,
+     0.5208807375782704,
+     0.06803316716072526,
+     0.034016583580362574
+    ],
+    "aw_check": 0.4500000001221544,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 2.8810132057799365e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007465441725726077
+    },
+    "log10_eta_org_phase": 3.1950369215755474,
+    "x_org_phase": [
+     0.3921272870882079,
+     0.6000269086361429,
+     0.005230536183766232,
+     0.002615268091883058
+    ],
+    "aw_check": 0.45000000000135504,
+    "tpd_min": 0.0,
+    "max_si": 9.0829169185902e-10,
+    "ln_aw_resid": 3.011257909690812e-12,
+    "log10_eta": 3.1950369215755474,
+    "solid_as": true,
+    "frac_as_dissolved": 0.013516530362555772,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 0.68,
+   "rh": 0.05,
+   "s1": 2.7021948837705714,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.680088705540725,
+    "x_org_phase": [
+     0.04602291363214464,
+     0.6782093811975,
+     0.1838451367802371,
+     0.09192256839011842
+    ],
+    "aw_check": 0.050000000005317395,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.063478194396339e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007557373995957506
+    },
+    "log10_eta_org_phase": 5.645900026562529,
+    "x_org_phase": [
+     0.05465604481963778,
+     0.9373683996667718,
+     0.00531703700906025,
+     0.002658518504530334
+    ],
+    "aw_check": 0.050000000006188525,
+    "tpd_min": 0.0,
+    "max_si": 5.097609487303423e-09,
+    "ln_aw_resid": 1.2377032732047155e-10,
+    "log10_eta": 5.645900026562529,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0013686001741753607,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 0.68,
+   "rh": 0.1,
+   "s1": 1.2639673601825687,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.218627397378471,
+    "x_org_phase": [
+     0.09068716049015195,
+     0.659558435467007,
+     0.16650293602856056,
+     0.08325146801428031
+    ],
+    "aw_check": 0.10000000052420542,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 5.242053902065891e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007556892465374499
+    },
+    "log10_eta_org_phase": 5.171061759998957,
+    "x_org_phase": [
+     0.10512319446340944,
+     0.8869791154115765,
+     0.005265126750009569,
+     0.002632563375004556
+    ],
+    "aw_check": 0.10000000000608907,
+    "tpd_min": 0.0,
+    "max_si": 4.871784795024148e-09,
+    "ln_aw_resid": 6.089040383017164e-11,
+    "log10_eta": 5.171061759998957,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0014322296254135978,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 0.68,
+   "rh": 0.15,
+   "s1": 0.46620466067665317,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.7583381823735795,
+    "x_org_phase": [
+     0.1338457250170241,
+     0.637676392995125,
+     0.15231858799190057,
+     0.07615929399595033
+    ],
+    "aw_check": 0.1500000005147151,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.4314340258134735e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007556337161147236
+    },
+    "log10_eta_org_phase": 4.718586636590669,
+    "x_org_phase": [
+     0.1521045015696239,
+     0.8400326126538468,
+     0.005241923851019794,
+     0.0026209619255096977
+    ],
+    "aw_check": 0.15000000000597855,
+    "tpd_min": 0.0,
+    "max_si": 4.635913028461225e-09,
+    "ln_aw_resid": 3.985700658404312e-11,
+    "log10_eta": 4.718586636590669,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0015056075260044615,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 0.68,
+   "rh": 0.2,
+   "s1": -0.0485470821480682,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.3057347958228185,
+    "x_org_phase": [
+     0.17569200079553926,
+     0.6157960787107657,
+     0.13900794699579663,
+     0.06950397349789833
+    ],
+    "aw_check": 0.20000000000003582,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.7896795156957523e-13
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007555695926953951
+    },
+    "log10_eta_org_phase": 4.285698779546982,
+    "x_org_phase": [
+     0.19616061210462526,
+     0.7959696441964755,
+     0.0052464957992666315,
+     0.0026232478996326266
+    ],
+    "aw_check": 0.20000000000585658,
+    "tpd_min": 0.0,
+    "max_si": 4.3903014973478705e-09,
+    "ln_aw_resid": 2.928279840830328e-11,
+    "log10_eta": 4.285698779546982,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0015903402123047037,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 0.68,
+   "rh": 0.25,
+   "s1": -0.4132443410054125,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.8651941051094822,
+    "x_org_phase": [
+     0.2164764803866689,
+     0.5951824774198651,
+     0.125560694795644,
+     0.06278034739782201
+    ],
+    "aw_check": 0.250000000004942,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.9767965042660762e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007554952785833342
+    },
+    "log10_eta_org_phase": 3.8698972389269817,
+    "x_org_phase": [
+     0.23774905999900758,
+     0.7543323502936583,
+     0.0052790598048901675,
+     0.0026395299024439935
+    ],
+    "aw_check": 0.2500000000057243,
+    "tpd_min": 0.0,
+    "max_si": 4.135213102496316e-09,
+    "ln_aw_resid": 2.289723965986923e-11,
+    "log10_eta": 3.8698972389269817,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0016885388799817889,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 0.68,
+   "rh": 0.3,
+   "s1": -0.6887074821028025,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.4396145837227188,
+    "x_org_phase": [
+     0.2564371968949294,
+     0.5763574321637255,
+     0.1114702472942301,
+     0.055735123647115054
+    ],
+    "aw_check": 0.30000000000484256,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.6141976644235e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007554086668179986
+    },
+    "log10_eta_org_phase": 3.469010310566674,
+    "x_org_phase": [
+     0.2772518639620928,
+     0.7147366541812601,
+     0.005340987904432185,
+     0.0026704939522150775
+    ],
+    "aw_check": 0.300000000005582,
+    "tpd_min": 0.0,
+    "max_si": 3.883850172026193e-09,
+    "ln_aw_resid": 1.8606893803507774e-11,
+    "log10_eta": 3.469010310566674,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0018029876666963791,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 0.68,
+   "rh": 0.35,
+   "s1": -0.9068629413765767,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.0303092286130293,
+    "x_org_phase": [
+     0.29571239169906854,
+     0.5590320563319026,
+     0.09683703464601923,
+     0.04841851732300963
+    ],
+    "aw_check": 0.3500000000047458,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.3559597888956887e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00755306949781519
+    },
+    "log10_eta_org_phase": 3.081123818929591,
+    "x_org_phase": [
+     0.31499571454546926,
+     0.6768518719246338,
+     0.005434942353265261,
+     0.002717471176631651
+    ],
+    "aw_check": 0.35000000000542825,
+    "tpd_min": 0.0,
+    "max_si": 3.614558027886794e-09,
+    "ln_aw_resid": 1.5509371564803587e-11,
+    "log10_eta": 3.081123818929591,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0019373965587009487,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 0.68,
+   "rh": 0.4,
+   "s1": -1.0862335777491328,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 2.637279463279195,
+    "x_org_phase": [
+     0.33433126808684344,
+     0.5424550489634595,
+     0.08214245529979795,
+     0.041071227649899004
+    ],
+    "aw_check": 0.400000000004649,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.1622480755590914e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007551863267554545
+    },
+    "log10_eta_org_phase": 2.7045094407931582,
+    "x_org_phase": [
+     0.3512674819822263,
+     0.6403847663451214,
+     0.005565167781768917,
+     0.0027825838908832
+    ],
+    "aw_check": 0.40000000000526265,
+    "tpd_min": 0.0,
+    "max_si": 3.336015061417008e-09,
+    "ln_aw_resid": 1.3156586931017955e-11,
+    "log10_eta": 2.7045094407931582,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0020967878253420518,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 0.68,
+   "rh": 0.45,
+   "s1": -1.23845422102484,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 2.2597793347560087,
+    "x_org_phase": [
+     0.37225998574721336,
+     0.5258278345921601,
+     0.0679414531070844,
+     0.03397072655354223
+    ],
+    "aw_check": 0.45000000000458734,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.0194067812108187e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007550415455229901
+    },
+    "log10_eta_org_phase": 2.3375588430340066,
+    "x_org_phase": [
+     0.38632693481614927,
+     0.605066057979246,
+     0.005738004803070991,
+     0.0028690024015337427
+    ],
+    "aw_check": 0.45000000000508716,
+    "tpd_min": 0.0,
+    "max_si": 3.061338335608177e-09,
+    "ln_aw_resid": 1.1304845948245656e-11,
+    "log10_eta": 2.3375588430340066,
+    "solid_as": true,
+    "frac_as_dissolved": 0.002288101745920158,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 1.67,
+   "rh": 0.05,
+   "s1": 4.986642785084657,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.680088703014786,
+    "x_org_phase": [
+     0.046022913847574606,
+     0.6782093805058975,
+     0.1838451370976853,
+     0.09192256854884265
+    ],
+    "aw_check": 0.05000000026019072,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 5.2038142683841215e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007542295133867597
+    },
+    "log10_eta_org_phase": 5.645900026576267,
+    "x_org_phase": [
+     0.05465604481672203,
+     0.9373683996820232,
+     0.005317037000836407,
+     0.0026585185004182684
+    ],
+    "aw_check": 0.050000000003028316,
+    "tpd_min": 0.0,
+    "max_si": 2.5020599342395755e-09,
+    "ln_aw_resid": 6.056621870698109e-11,
+    "log10_eta": 5.645900026576267,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0033611210107359845,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 1.67,
+   "rh": 0.1,
+   "s1": 3.990262962792241,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.218627400299554,
+    "x_org_phase": [
+     0.0906871603016746,
+     0.6595584364858428,
+     0.16650293547498843,
+     0.08325146773749417
+    ],
+    "aw_check": 0.10000000025685003,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 2.56850007929188e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007541112551406728
+    },
+    "log10_eta_org_phase": 5.171061760012441,
+    "x_org_phase": [
+     0.10512319446107693,
+     0.8869791154256792,
+     0.005265126742162634,
+     0.0026325633710812895
+    ],
+    "aw_check": 0.1000000000029799,
+    "tpd_min": 0.0,
+    "max_si": 2.3912641172740834e-09,
+    "ln_aw_resid": 2.979883007014905e-11,
+    "log10_eta": 5.171061760012441,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0035173874571149746,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 1.67,
+   "rh": 0.15,
+   "s1": 3.1270093860531474,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.758338185373022,
+    "x_org_phase": [
+     0.13384572486103627,
+     0.6376763940190042,
+     0.1523185874133063,
+     0.0761592937066531
+    ],
+    "aw_check": 0.15000000025254476,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.6836316785173722e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00753974878955488
+    },
+    "log10_eta_org_phase": 4.718586636605219,
+    "x_org_phase": [
+     0.1521045015677537,
+     0.8400326126669739,
+     0.005241923843514955,
+     0.0026209619217574696
+    ],
+    "aw_check": 0.15000000000292574,
+    "tpd_min": 0.0,
+    "max_si": 2.275054852840519e-09,
+    "ln_aw_resid": 1.95048421858246e-11,
+    "log10_eta": 4.718586636605219,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0036975949482184376,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 1.67,
+   "rh": 0.2,
+   "s1": 2.3766394810769182,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.3057347930775345,
+    "x_org_phase": [
+     0.17569200093922302,
+     0.6157960779572893,
+     0.1390079474023252,
+     0.0695039737011625
+    ],
+    "aw_check": 0.20000000024753464,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.2376730751384457e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00753817399381595
+    },
+    "log10_eta_org_phase": 4.285698779562989,
+    "x_org_phase": [
+     0.1961606121031223,
+     0.795969644208762,
+     0.00524649579207725,
+     0.0026232478960384804
+    ],
+    "aw_check": 0.20000000000286636,
+    "tpd_min": 0.0,
+    "max_si": 2.1541417954962228e-09,
+    "ln_aw_resid": 1.433164698028122e-11,
+    "log10_eta": 4.285698779562989,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0039056884571603227,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 1.67,
+   "rh": 0.25,
+   "s1": 1.7222161258925452,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.865194102406894,
+    "x_org_phase": [
+     0.21647648050478713,
+     0.5951824766666431,
+     0.12556069521904661,
+     0.06278034760952318
+    ],
+    "aw_check": 0.25000000024271263,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 9.708505110950227e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0075363489266526
+    },
+    "log10_eta_org_phase": 3.8698972389446404,
+    "x_org_phase": [
+     0.2377490599977935,
+     0.7543323503052116,
+     0.005279059797996677,
+     0.00263952989899822
+    ],
+    "aw_check": 0.2500000000028016,
+    "tpd_min": 0.0,
+    "max_si": 2.0291351238155286e-09,
+    "ln_aw_resid": 1.1206369165961405e-11,
+    "log10_eta": 3.8698972389446404,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0041468528321253134,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 1.67,
+   "rh": 0.3,
+   "s1": 1.1498526835658167,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.439614581000076,
+    "x_org_phase": [
+     0.2564371969901968,
+     0.5763574313830038,
+     0.1114702477511998,
+     0.05573512387559973
+    ],
+    "aw_check": 0.3000000002380873,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 7.936244994510844e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007534221843592953
+    },
+    "log10_eta_org_phase": 3.469010310586047,
+    "x_org_phase": [
+     0.2772518639611107,
+     0.7147366541922228,
+     0.0053409878977777455,
+     0.00267049394888871
+    ],
+    "aw_check": 0.30000000000273186,
+    "tpd_min": 0.0,
+    "max_si": 1.9005655244042075e-09,
+    "ln_aw_resid": 9.106271292580459e-12,
+    "log10_eta": 3.469010310586047,
+    "solid_as": true,
+    "frac_as_dissolved": 0.004427925587626885,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 1.67,
+   "rh": 0.35,
+   "s1": 0.6481588967594398,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.03030922585703,
+    "x_org_phase": [
+     0.2957123917709476,
+     0.5590320555130425,
+     0.09683703514400685,
+     0.04841851757200321
+    ],
+    "aw_check": 0.35000000023363065,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.675162644853572e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007531723792844766
+    },
+    "log10_eta_org_phase": 3.081123818950795,
+    "x_org_phase": [
+     0.314995714544659,
+     0.6768518719350359,
+     0.005434942346870187,
+     0.002717471173434807
+    ],
+    "aw_check": 0.350000000002656,
+    "tpd_min": 0.0,
+    "max_si": 1.7689148340549465e-09,
+    "ln_aw_resid": 7.588818462522795e-12,
+    "log10_eta": 3.081123818950795,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0047580180134921485,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 1.67,
+   "rh": 0.4,
+   "s1": 0.20773588867137596,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 2.6372794604671697,
+    "x_org_phase": [
+     0.33433126813523595,
+     0.5424550480991683,
+     0.08214245584373077,
+     0.041071227921865135
+    ],
+    "aw_check": 0.4000000002291638,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 5.729094976203442e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007528761433234727
+    },
+    "log10_eta_org_phase": 2.7045094408162096,
+    "x_org_phase": [
+     0.35126748198153906,
+     0.640384766355014,
+     0.005565167775631433,
+     0.00278258388781542
+    ],
+    "aw_check": 0.4000000000025758,
+    "tpd_min": 0.0,
+    "max_si": 1.6346195924610285e-09,
+    "ln_aw_resid": 6.4394045651283705e-12,
+    "log10_eta": 2.7045094408162096,
+    "solid_as": true,
+    "frac_as_dissolved": 0.005149464212362652,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 1.67,
+   "rh": 0.45,
+   "s1": -0.17923700892108654,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 2.2597793347890014,
+    "x_org_phase": [
+     0.37225998574715846,
+     0.5258278346032359,
+     0.06794145309973733,
+     0.0339707265498684
+    ],
+    "aw_check": 0.4500000000022441,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.986899782011278e-12
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007525205776497256
+    },
+    "log10_eta_org_phase": 2.337558843058963,
+    "x_org_phase": [
+     0.3863269348155483,
+     0.6050660579887327,
+     0.00573800479714628,
+     0.0028690023985727515
+    ],
+    "aw_check": 0.45000000000249,
+    "tpd_min": 0.0,
+    "max_si": 1.4980190837787788e-09,
+    "ln_aw_resid": 5.53335155473178e-12,
+    "log10_eta": 2.337558843058963,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0056193086936516265,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.09,
+   "rh": 0.05,
+   "s1": 6.501561998549808,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 7.071242101533714,
+    "x_org_phase": [
+     0.047117506108253215,
+     0.6756772468784777,
+     0.184803498008846,
+     0.09240174900442298
+    ],
+    "aw_check": 0.050000000216743674,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.334873349165491e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007538197416511432
+    },
+    "log10_eta_org_phase": 7.048297423574112,
+    "x_org_phase": [
+     0.056510560431871505,
+     0.9360999879031178,
+     0.004926301110007199,
+     0.0024631505550036198
+    ],
+    "aw_check": 0.050000000002503674,
+    "tpd_min": 0.0,
+    "max_si": 2.3089783696139676e-09,
+    "ln_aw_resid": 5.007327885664381e-11,
+    "log10_eta": 7.048297423574112,
+    "solid_as": true,
+    "frac_as_dissolved": 0.003902593382179389,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.09,
+   "rh": 0.1,
+   "s1": 5.479185063401973,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.510194035256131,
+    "x_org_phase": [
+     0.09269013241063243,
+     0.6564307964074089,
+     0.16725271412130585,
+     0.0836263570606529
+    ],
+    "aw_check": 0.10000000021420072,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 2.1420070162037064e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00753687543230541
+    },
+    "log10_eta_org_phase": 6.485018831970355,
+    "x_org_phase": [
+     0.10831461731512765,
+     0.8843916160641834,
+     0.004862511080459266,
+     0.0024312555402296733
+    ],
+    "aw_check": 0.10000000000246814,
+    "tpd_min": 0.0,
+    "max_si": 2.2104323094129796e-09,
+    "ln_aw_resid": 2.468114601583693e-11,
+    "log10_eta": 6.485018831970355,
+    "solid_as": true,
+    "frac_as_dissolved": 0.004077280375163173,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.09,
+   "rh": 0.15,
+   "s1": 4.561932801471062,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.959542954290893,
+    "x_org_phase": [
+     0.1365769208132728,
+     0.6340623922639599,
+     0.15290712461517825,
+     0.0764535623075891
+    ],
+    "aw_check": 0.15000000021040955,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.4027303762986776e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00753534091785719
+    },
+    "log10_eta_org_phase": 5.951977875848452,
+    "x_org_phase": [
+     0.156254646983452,
+     0.8365034391395225,
+     0.004827942584683577,
+     0.002413971292341847
+    ],
+    "aw_check": 0.15000000000242736,
+    "tpd_min": 0.0,
+    "max_si": 2.1060518051729815e-09,
+    "ln_aw_resid": 1.6182388762331357e-11,
+    "log10_eta": 5.951977875848452,
+    "solid_as": true,
+    "frac_as_dissolved": 0.004280051114351352,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.09,
+   "rh": 0.2,
+   "s1": 3.7387764121119833,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.424937918860775,
+    "x_org_phase": [
+     0.17900085975250404,
+     0.6117774253337214,
+     0.13948114327584976,
+     0.06974057163792481
+    ],
+    "aw_check": 0.20000000020660413,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.0330205579833773e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007533561019896261
+    },
+    "log10_eta_org_phase": 5.445039482702229,
+    "x_org_phase": [
+     0.20098740700619946,
+     0.7917811771082155,
+     0.004820943923723423,
+     0.002410471961861656
+    ],
+    "aw_check": 0.20000000000238152,
+    "tpd_min": 0.0,
+    "max_si": 1.9930453121208558e-09,
+    "ln_aw_resid": 1.1907586028314654e-11,
+    "log10_eta": 5.445039482702229,
+    "solid_as": true,
+    "frac_as_dissolved": 0.004515246830907924,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.09,
+   "rh": 0.25,
+   "s1": 2.9995315302390693,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.910175390172849,
+    "x_org_phase": [
+     0.22024204183309123,
+     0.5908226351483723,
+     0.12595688201235775,
+     0.06297844100617879
+    ],
+    "aw_check": 0.2500000002027023,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 8.108091975600473e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0075314919084493535
+    },
+    "log10_eta_org_phase": 4.96068314325246,
+    "x_org_phase": [
+     0.24303832504287556,
+     0.7496999783623377,
+     0.00484113106319121,
+     0.0024205655315955718
+    ],
+    "aw_check": 0.2500000000023311,
+    "tpd_min": 0.0,
+    "max_si": 1.881203220976957e-09,
+    "ln_aw_resid": 9.32431909461684e-12,
+    "log10_eta": 4.96068314325246,
+    "solid_as": true,
+    "frac_as_dissolved": 0.004788659217502503,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.09,
+   "rh": 0.3,
+   "s1": 2.3352175390592835,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.417726567356985,
+    "x_org_phase": [
+     0.26056588216563487,
+     0.5717230509837885,
+     0.11180737790038447,
+     0.05590368895019213
+    ],
+    "aw_check": 0.3000000001989489,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.631630800058019e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007529075334924515
+    },
+    "log10_eta_org_phase": 4.4959320646473815,
+    "x_org_phase": [
+     0.2828383392748301,
+     0.7098276888612811,
+     0.004889314575925981,
+     0.0024446572879628036
+    ],
+    "aw_check": 0.30000000000227617,
+    "tpd_min": 0.0,
+    "max_si": 1.7644930239146817e-09,
+    "ln_aw_resid": 7.58726415028832e-12,
+    "log10_eta": 4.4959320646473815,
+    "solid_as": true,
+    "frac_as_dissolved": 0.005107985243074035,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.09,
+   "rh": 0.35,
+   "s1": 1.7380171163271945,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.9483186324145243,
+    "x_org_phase": [
+     0.3001304487871556,
+     0.554204789807358,
+     0.09710984093699103,
+     0.048554920468495376
+    ],
+    "aw_check": 0.3500000001953307,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 5.580877981969934e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007526233374939681
+    },
+    "log10_eta_org_phase": 4.048219524694365,
+    "x_org_phase": [
+     0.3207499345715743,
+     0.6717987077530914,
+     0.004967571783556333,
+     0.0024837858917780052
+    ],
+    "aw_check": 0.35000000000221615,
+    "tpd_min": 0.0,
+    "max_si": 1.6441519534726723e-09,
+    "ln_aw_resid": 6.332045998647118e-12,
+    "log10_eta": 4.048219524694365,
+    "solid_as": true,
+    "frac_as_dissolved": 0.005483521835470093,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.09,
+   "rh": 0.4,
+   "s1": 1.2011567963618588,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.5011105235880597,
+    "x_org_phase": [
+     0.3389751349818134,
+     0.5375240151723986,
+     0.08233389989719213,
+     0.0411669499485959
+    ],
+    "aw_check": 0.40000000019169973,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.792493069061265e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007522860350038193
+    },
+    "log10_eta_org_phase": 3.615276546575959,
+    "x_org_phase": [
+     0.35708644709268017,
+     0.6352943384672018,
+     0.005079476293412001,
+     0.0025397381467058182
+    ],
+    "aw_check": 0.40000000000215213,
+    "tpd_min": 0.0,
+    "max_si": 1.5208701242830358e-09,
+    "ln_aw_resid": 5.380251799635971e-12,
+    "log10_eta": 3.615276546575959,
+    "solid_as": true,
+    "frac_as_dissolved": 0.00592923334595282,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.09,
+   "rh": 0.45,
+   "s1": 0.7187783055507238,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.0743894760364725,
+    "x_org_phase": [
+     0.37706951166809166,
+     0.5208807372073451,
+     0.06803316741637562,
+     0.03401658370818764
+    ],
+    "aw_check": 0.45000000018786696,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.1748215995340843e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007518810144038252
+    },
+    "log10_eta_org_phase": 3.1950369215666123,
+    "x_org_phase": [
+     0.3921272870883545,
+     0.6000269086335007,
+     0.005230536185430051,
+     0.0026152680927147205
+    ],
+    "aw_check": 0.4500000000020818,
+    "tpd_min": 0.0,
+    "max_si": 1.3951355903873974e-09,
+    "ln_aw_resid": 4.626188321310565e-12,
+    "log10_eta": 3.1950369215666123,
+    "solid_as": true,
+    "frac_as_dissolved": 0.006464427566784761,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 3.26,
+   "rh": 0.05,
+   "s1": 6.817726034124191,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 7.0712421022155,
+    "x_org_phase": [
+     0.047117506067011886,
+     0.6756772471446693,
+     0.18480349785887923,
+     0.09240174892943959
+    ],
+    "aw_check": 0.050000000164677566,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.4714040531014234e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007521664153425463
+    },
+    "log10_eta_org_phase": 7.048297423577904,
+    "x_org_phase": [
+     0.056510560431306804,
+     0.9360999879061058,
+     0.004926301108391527,
+     0.0024631505541958315
+    ],
+    "aw_check": 0.05000000000190244,
+    "tpd_min": 0.0,
+    "max_si": 1.7544503905231323e-09,
+    "ln_aw_resid": 3.8048675321533665e-11,
+    "log10_eta": 7.048297423577904,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0060872987663597505,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 3.26,
+   "rh": 0.1,
+   "s1": 6.035373931452708,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.510194035981084,
+    "x_org_phase": [
+     0.09269013237766054,
+     0.6564307966647814,
+     0.16725271397170535,
+     0.08362635698585268
+    ],
+    "aw_check": 0.1000000001628025,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 2.1936306104919367e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007519602111075521
+    },
+    "log10_eta_org_phase": 6.485018831974139,
+    "x_org_phase": [
+     0.10831461731468371,
+     0.8843916160669352,
+     0.004862511078920804,
+     0.0024312555394604175
+    ],
+    "aw_check": 0.10000000000187545,
+    "tpd_min": 0.0,
+    "max_si": 1.6795725088503133e-09,
+    "ln_aw_resid": 1.8754331421177994e-11,
+    "log10_eta": 6.485018831974139,
+    "solid_as": true,
+    "frac_as_dissolved": 0.006359777042480852,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 3.26,
+   "rh": 0.15,
+   "s1": 5.293542681093856,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.959542955045478,
+    "x_org_phase": [
+     0.13657692078814324,
+     0.6340623925186151,
+     0.15290712446216115,
+     0.07645356223108056
+    ],
+    "aw_check": 0.15000000015992954,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.4748642307438331e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00751720856222341
+    },
+    "log10_eta_org_phase": 5.951977875852489,
+    "x_org_phase": [
+     0.15625464698310257,
+     0.8365034391420745,
+     0.004827942583215301,
+     0.002413971291607673
+    ],
+    "aw_check": 0.15000000000184466,
+    "tpd_min": 0.0,
+    "max_si": 1.6002652813984497e-09,
+    "ln_aw_resid": 1.2297718399167934e-11,
+    "log10_eta": 5.951977875852489,
+    "solid_as": true,
+    "frac_as_dissolved": 0.006676060587798684,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 3.26,
+   "rh": 0.2,
+   "s1": 4.592141119970696,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.424937919635895,
+    "x_org_phase": [
+     0.17900085973382837,
+     0.6117774255814781,
+     0.1394811431231291,
+     0.06974057156156449
+    ],
+    "aw_check": 0.20000000015694083,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.0188652144194066e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007514432262054739
+    },
+    "log10_eta_org_phase": 5.445039482706557,
+    "x_org_phase": [
+     0.20098740700592196,
+     0.7917811771105829,
+     0.004820943922330027,
+     0.0024104719611649935
+    ],
+    "aw_check": 0.2000000000018096,
+    "tpd_min": 0.0,
+    "max_si": 1.5171477685260726e-09,
+    "ln_aw_resid": 9.047873561485176e-12,
+    "log10_eta": 5.445039482706557,
+    "solid_as": true,
+    "frac_as_dissolved": 0.007042920892086892,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 3.26,
+   "rh": 0.25,
+   "s1": 3.930119800236836,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.910175390963259,
+    "x_org_phase": [
+     0.22024204182000037,
+     0.5908226353899149,
+     0.12595688186005646,
+     0.06297844093002819
+    ],
+    "aw_check": 0.25000000015385154,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 7.056892847856489e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007511204844199999
+    },
+    "log10_eta_org_phase": 4.960683143257099,
+    "x_org_phase": [
+     0.2430383250426564,
+     0.7496999783645661,
+     0.004841131061851676,
+     0.002420565530925781
+    ],
+    "aw_check": 0.25000000000177136,
+    "tpd_min": 0.0,
+    "max_si": 1.4307271201108307e-09,
+    "ln_aw_resid": 7.085443343157749e-12,
+    "log10_eta": 4.960683143257099,
+    "solid_as": true,
+    "frac_as_dissolved": 0.007469391887412464,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 3.26,
+   "rh": 0.3,
+   "s1": 3.306046183504933,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.417726568158091,
+    "x_org_phase": [
+     0.2605658821573605,
+     0.5717230512198407,
+     0.11180737774853254,
+     0.05590368887426621
+    ],
+    "aw_check": 0.300000000150806,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 5.026867810897784e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007507435452003599
+    },
+    "log10_eta_org_phase": 4.495932064652374,
+    "x_org_phase": [
+     0.28283833927465535,
+     0.7098276888633859,
+     0.004889314574639262,
+     0.002444657287319541
+    ],
+    "aw_check": 0.3000000000017293,
+    "tpd_min": 0.0,
+    "max_si": 1.3414705180014863e-09,
+    "ln_aw_resid": 5.764277943853813e-12,
+    "log10_eta": 4.495932064652374,
+    "solid_as": true,
+    "frac_as_dissolved": 0.007967479372244176,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 3.26,
+   "rh": 0.35,
+   "s1": 2.718331270495331,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.9483186332291353,
+    "x_org_phase": [
+     0.30013044878421213,
+     0.5542047900441436,
+     0.09710984078109625,
+     0.04855492039054807
+    ],
+    "aw_check": 0.35000000014819305,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.234088635257649e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007503002538343299
+    },
+    "log10_eta_org_phase": 4.048219524699736,
+    "x_org_phase": [
+     0.3207499345714335,
+     0.6717987077550868,
+     0.004967571782319847,
+     0.0024837858911598487
+    ],
+    "aw_check": 0.35000000000168413,
+    "tpd_min": 0.0,
+    "max_si": 1.2497572143832514e-09,
+    "ln_aw_resid": 4.8119286333303535e-12,
+    "log10_eta": 4.048219524699736,
+    "solid_as": true,
+    "frac_as_dissolved": 0.008553244583315989,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 3.26,
+   "rh": 0.4,
+   "s1": 2.1653465273440435,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.501110524422693,
+    "x_org_phase": [
+     0.3389751349842612,
+     0.537524015413373,
+     0.08233389973491058,
+     0.04116694986745523
+    ],
+    "aw_check": 0.4000000001456647,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.6416170079434096e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007497741265052273
+    },
+    "log10_eta_org_phase": 3.6152765465816947,
+    "x_org_phase": [
+     0.357086447092563,
+     0.6352943384691027,
+     0.005079476292223003,
+     0.0025397381461113627
+    ],
+    "aw_check": 0.4000000000016346,
+    "tpd_min": 0.0,
+    "max_si": 1.155951362408203e-09,
+    "ln_aw_resid": 4.086397886737814e-12,
+    "log10_eta": 3.6152765465816947,
+    "solid_as": true,
+    "frac_as_dissolved": 0.009248469235992395,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 3.26,
+   "rh": 0.45,
+   "s1": 1.6454929592076122,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.0743894768927422,
+    "x_org_phase": [
+     0.3770695116744508,
+     0.5208807374493318,
+     0.06803316725081167,
+     0.034016583625405744
+    ],
+    "aw_check": 0.4500000001427511,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.1722469095996075e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007491423718851736
+    },
+    "log10_eta_org_phase": 3.195036921572748,
+    "x_org_phase": [
+     0.39212728708825356,
+     0.6000269086353176,
+     0.005230536184285942,
+     0.0026152680921428147
+    ],
+    "aw_check": 0.45000000000158213,
+    "tpd_min": 0.0,
+    "max_si": 1.060358051363508e-09,
+    "ln_aw_resid": 3.5158542743829457e-12,
+    "log10_eta": 3.195036921572748,
+    "solid_as": true,
+    "frac_as_dissolved": 0.01008326979093112,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.69,
+   "rh": 0.05,
+   "s1": 6.708619810042061,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 7.071242101952803,
+    "x_org_phase": [
+     0.04711750608226235,
+     0.6756772470314824,
+     0.18480349792417022,
+     0.09240174896208511
+    ],
+    "aw_check": 0.05000000018437838,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.6875675846204103e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007529718820057088
+    },
+    "log10_eta_org_phase": 7.048297423576462,
+    "x_org_phase": [
+     0.05651056043152047,
+     0.9360999879049747,
+     0.004926301109003062,
+     0.0024631505545016762
+    ],
+    "aw_check": 0.050000000002129924,
+    "tpd_min": 0.0,
+    "max_si": 1.9643456028450856e-09,
+    "ln_aw_resid": 4.2598369276447556e-11,
+    "log10_eta": 7.048297423576462,
+    "solid_as": true,
+    "frac_as_dissolved": 0.005022955117656671,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.69,
+   "rh": 0.1,
+   "s1": 5.8394499988168596,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.510194035700387,
+    "x_org_phase": [
+     0.0926901323896422,
+     0.6564307965579879,
+     0.16725271403491332,
+     0.08362635701745665
+    ],
+    "aw_check": 0.10000000018227803,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.8889534381116846e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007528017318854183
+    },
+    "log10_eta_org_phase": 6.485018831972736,
+    "x_org_phase": [
+     0.10831461731485173,
+     0.8843916160658934,
+     0.0048625110795031444,
+     0.0024312555397515956
+    ],
+    "aw_check": 0.10000000000209985,
+    "tpd_min": 0.0,
+    "max_si": 1.8805166590585287e-09,
+    "ln_aw_resid": 2.099831419855036e-11,
+    "log10_eta": 6.485018831972736,
+    "solid_as": true,
+    "frac_as_dissolved": 0.005247791486608146,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.69,
+   "rh": 0.15,
+   "s1": 5.03052500230523,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.959542954751657,
+    "x_org_phase": [
+     0.13657692079696,
+     0.6340623924132287,
+     0.1529071245265409,
+     0.07645356226327042
+    ],
+    "aw_check": 0.15000000017905768,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.274452543498228e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00752604227394243
+    },
+    "log10_eta_org_phase": 5.951977875850942,
+    "x_org_phase": [
+     0.1562546469832349,
+     0.8365034391411085,
+     0.004827942583771095,
+     0.0024139712918855227
+    ],
+    "aw_check": 0.1500000000020652,
+    "tpd_min": 0.0,
+    "max_si": 1.7917165806569102e-09,
+    "ln_aw_resid": 1.3768097772981491e-11,
+    "log10_eta": 5.951977875850942,
+    "solid_as": true,
+    "frac_as_dissolved": 0.005508773921247315,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.69,
+   "rh": 0.2,
+   "s1": 4.2790813696710766,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.424937919333922,
+    "x_org_phase": [
+     0.17900085974020954,
+     0.6117774254804673,
+     0.13948114318621546,
+     0.06974057159310769
+    ],
+    "aw_check": 0.20000000017578695,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 8.837759413182766e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007523751400490314
+    },
+    "log10_eta_org_phase": 5.445039482704948,
+    "x_org_phase": [
+     0.20098740700602646,
+     0.7917811771096813,
+     0.004820943922861448,
+     0.0024104719614306577
+    ],
+    "aw_check": 0.2000000000020263,
+    "tpd_min": 0.0,
+    "max_si": 1.6986470285917932e-09,
+    "ln_aw_resid": 1.0131451233519329e-11,
+    "log10_eta": 5.445039482704948,
+    "solid_as": true,
+    "frac_as_dissolved": 0.005811489939209613,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.69,
+   "rh": 0.25,
+   "s1": 3.5817570067214937,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.910175390654436,
+    "x_org_phase": [
+     0.22024204182427612,
+     0.5908226352920763,
+     0.12595688192243182,
+     0.06297844096121584
+    ],
+    "aw_check": 0.2500000001724496,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.897984405895841e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007521088285757354
+    },
+    "log10_eta_org_phase": 4.960683143255356,
+    "x_org_phase": [
+     0.24303832504273906,
+     0.7496999783637199,
+     0.004841131062360655,
+     0.002420565531180279
+    ],
+    "aw_check": 0.2500000000019832,
+    "tpd_min": 0.0,
+    "max_si": 1.6018897597280812e-09,
+    "ln_aw_resid": 7.932765555551669e-12,
+    "log10_eta": 4.960683143255356,
+    "solid_as": true,
+    "frac_as_dissolved": 0.00616339392002293,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.69,
+   "rh": 0.3,
+   "s1": 2.935150508463555,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.417726567858109,
+    "x_org_phase": [
+     0.26056588216199866,
+     0.5717230511368793,
+     0.1118073778007481,
+     0.05590368890037398
+    ],
+    "aw_check": 0.30000000016976425,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 5.658808976960472e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007517977959067621
+    },
+    "log10_eta_org_phase": 4.495932064650473,
+    "x_org_phase": [
+     0.28283833927472124,
+     0.7098276888625877,
+     0.004889314575127422,
+     0.0024446572875635756
+    ],
+    "aw_check": 0.3000000000019359,
+    "tpd_min": 0.0,
+    "max_si": 1.501958141192361e-09,
+    "ln_aw_resid": 6.45306030833126e-12,
+    "log10_eta": 4.495932064650473,
+    "solid_as": true,
+    "frac_as_dissolved": 0.006574392488803807,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.69,
+   "rh": 0.35,
+   "s1": 2.3360047525708696,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.9483186329135127,
+    "x_org_phase": [
+     0.3001304487849079,
+     0.5542047899510255,
+     0.09710984084271115,
+     0.04855492042135548
+    ],
+    "aw_check": 0.350000000166178,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.747944259975156e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007514320125403068
+    },
+    "log10_eta_org_phase": 4.048219524697692,
+    "x_org_phase": [
+     0.32074993457148676,
+     0.6717987077543304,
+     0.0049675717827886105,
+     0.0024837858913941933
+    ],
+    "aw_check": 0.3500000000018853,
+    "tpd_min": 0.0,
+    "max_si": 1.399277610447669e-09,
+    "ln_aw_resid": 5.3868021154812595e-12,
+    "log10_eta": 4.048219524697692,
+    "solid_as": true,
+    "frac_as_dissolved": 0.007057738629238263,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.69,
+   "rh": 0.4,
+   "s1": 1.781282434504523,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.50111052409772,
+    "x_org_phase": [
+     0.33897513498254234,
+     0.537524015317443,
+     0.08233389980000984,
+     0.041166949900004836
+    ],
+    "aw_check": 0.4000000001630884,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.077208570762991e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007509978767994125
+    },
+    "log10_eta_org_phase": 3.615276546579508,
+    "x_org_phase": [
+     0.35708644709260745,
+     0.6352943384683822,
+     0.005079476292673606,
+     0.0025397381463366734
+    ],
+    "aw_check": 0.40000000000183034,
+    "tpd_min": 0.0,
+    "max_si": 1.2942442950691913e-09,
+    "ln_aw_resid": 4.575784195992583e-12,
+    "log10_eta": 3.615276546579508,
+    "solid_as": true,
+    "frac_as_dissolved": 0.007631405597256081,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "oir": 2.69,
+   "rh": 0.45,
+   "s1": 1.2682000761706427,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.0743894765605426,
+    "x_org_phase": [
+     0.3770695116713606,
+     0.520880737353907,
+     0.0680331673164884,
+     0.03401658365824407
+    ],
+    "aw_check": 0.4500000001598262,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.5516933838408704e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007504765823429774
+    },
+    "log10_eta_org_phase": 3.1950369215704257,
+    "x_org_phase": [
+     0.3921272870882917,
+     0.6000269086346293,
+     0.005230536184719499,
+     0.0026152680923595597
+    ],
+    "aw_check": 0.4500000000017709,
+    "tpd_min": 0.0,
+    "max_si": 1.1872210159413754e-09,
+    "ln_aw_resid": 3.93529653308633e-12,
+    "log10_eta": 3.1950369215704257,
+    "solid_as": true,
+    "frac_as_dissolved": 0.008320244091988891,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 7.63,
+   "rh": 0.05,
+   "s1": 7.042353051903012,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 7.071242104149274,
+    "x_org_phase": [
+     0.0471175059218099,
+     0.6756772474307566,
+     0.18480349776495572,
+     0.09240174888247786
+    ],
+    "aw_check": 0.05000000000111425,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.4376810852922972e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007459911709249655
+    },
+    "log10_eta_org_phase": 7.048297423581786,
+    "x_org_phase": [
+     0.05651056043072901,
+     0.9360999879091633,
+     0.004926301106738573,
+     0.0024631505533693086
+    ],
+    "aw_check": 0.05000000000128713,
+    "tpd_min": 0.0,
+    "max_si": 1.1871202076907394e-09,
+    "ln_aw_resid": 2.574251922737858e-11,
+    "log10_eta": 7.048297423581786,
+    "solid_as": true,
+    "frac_as_dissolved": 0.014247266739750911,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 7.63,
+   "rh": 0.1,
+   "s1": 6.4489399874746525,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 6.510194037939226,
+    "x_org_phase": [
+     0.09269013224644812,
+     0.6564307969767851,
+     0.16725271385117793,
+     0.08362635692558897
+    ],
+    "aw_check": 0.10000000000110065,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 7.852785088857672e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007455085518105757
+    },
+    "log10_eta_org_phase": 6.485018831978059,
+    "x_org_phase": [
+     0.10831461731422942,
+     0.8843916160697504,
+     0.004862511077346792,
+     0.002431255538673436
+    ],
+    "aw_check": 0.100000000001269,
+    "tpd_min": 0.0,
+    "max_si": 1.1364540697389458e-09,
+    "ln_aw_resid": 1.268984917146554e-11,
+    "log10_eta": 6.485018831978059,
+    "solid_as": true,
+    "frac_as_dissolved": 0.014884999637505272,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 7.63,
+   "rh": 0.15,
+   "s1": 5.865392610931495,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.959542957001085,
+    "x_org_phase": [
+     0.13657692067165536,
+     0.6340623928484648,
+     0.15290712431991998,
+     0.07645356215995999
+    ],
+    "aw_check": 0.1500000000010822,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.843458967229708e-11
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007449483439044256
+    },
+    "log10_eta_org_phase": 5.9519778758565876,
+    "x_org_phase": [
+     0.15625464698274452,
+     0.8365034391446857,
+     0.0048279425817130996,
+     0.002413971290856554
+    ],
+    "aw_check": 0.1500000000012479,
+    "tpd_min": 0.0,
+    "max_si": 1.0827867769069854e-09,
+    "ln_aw_resid": 8.319345212726148e-12,
+    "log10_eta": 5.9519778758565876,
+    "solid_as": true,
+    "frac_as_dissolved": 0.01562525836469179,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 7.63,
+   "rh": 0.2,
+   "s1": 5.29570765692548,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 5.4249379209198745,
+    "x_org_phase": [
+     0.17900085975912655,
+     0.6117774262739718,
+     0.1394811426446011,
+     0.06974057132230055
+    ],
+    "aw_check": 0.2000000001062337,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.1122164845243105e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007442985534048647
+    },
+    "log10_eta_org_phase": 5.445039482710986,
+    "x_org_phase": [
+     0.20098740700563983,
+     0.7917811771130198,
+     0.004820943920893599,
+     0.0024104719604467703
+    ],
+    "aw_check": 0.2000000000012246,
+    "tpd_min": 0.0,
+    "max_si": 1.0265437666578947e-09,
+    "ln_aw_resid": 6.122879980807738e-12,
+    "log10_eta": 5.445039482710986,
+    "solid_as": true,
+    "frac_as_dissolved": 0.016483891530811656,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 7.63,
+   "rh": 0.25,
+   "s1": 4.741808420224233,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.910175392241619,
+    "x_org_phase": [
+     0.2202420418490578,
+     0.5908226359882309,
+     0.12595688144180742,
+     0.0629784407209037
+    ],
+    "aw_check": 0.25000000010407714,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.9748682689169073e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007435431792260234
+    },
+    "log10_eta_org_phase": 4.960683143261866,
+    "x_org_phase": [
+     0.24303832504243278,
+     0.7496999783668533,
+     0.0048411310604759335,
+     0.002420565530237973
+    ],
+    "aw_check": 0.2500000000011984,
+    "tpd_min": 0.0,
+    "max_si": 9.680758694674552e-10,
+    "ln_aw_resid": 4.793498931121576e-12,
+    "log10_eta": 4.960683143261866,
+    "solid_as": true,
+    "frac_as_dissolved": 0.017482042970732824,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 7.63,
+   "rh": 0.3,
+   "s1": 4.204483990692774,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 4.417726569416206,
+    "x_org_phase": [
+     0.2605658821890623,
+     0.5717230517484192,
+     0.1118073773750125,
+     0.055903688687506246
+    ],
+    "aw_check": 0.3000000001021758,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.3173555579726326e-09
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007426609564512739
+    },
+    "log10_eta_org_phase": 4.495932064657502,
+    "x_org_phase": [
+     0.28283833927447716,
+     0.7098276888655431,
+     0.004889314573319771,
+     0.0024446572866598775
+    ],
+    "aw_check": 0.3000000000011696,
+    "tpd_min": 0.0,
+    "max_si": 9.076717433220693e-10,
+    "ln_aw_resid": 3.898881217878625e-12,
+    "log10_eta": 4.495932064657502,
+    "solid_as": true,
+    "frac_as_dissolved": 0.0186478121452866,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 7.63,
+   "rh": 0.35,
+   "s1": 3.683846934592081,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.948318634453264,
+    "x_org_phase": [
+     0.3001304488166563,
+     0.5542047905140276,
+     0.09710984044621071,
+     0.048554920223105334
+    ],
+    "aw_check": 0.3500000001004273,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 9.174587756177743e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0074162343708850855
+    },
+    "log10_eta_org_phase": 4.0482195247052335,
+    "x_org_phase": [
+     0.32074993457128936,
+     0.6717987077571314,
+     0.004967571781052827,
+     0.0024837858905263784
+    ],
+    "aw_check": 0.3500000000011392,
+    "tpd_min": 0.0,
+    "max_si": 8.456200462081398e-10,
+    "ln_aw_resid": 3.254951863596034e-12,
+    "log10_eta": 4.0482195247052335,
+    "solid_as": true,
+    "frac_as_dissolved": 0.020018790231244785,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 7.63,
+   "rh": 0.4,
+   "s1": 3.1795859395718824,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.5011105256045534,
+    "x_org_phase": [
+     0.33897513501548326,
+     0.5375240158310631,
+     0.08233389943563575,
+     0.04116694971781786
+    ],
+    "aw_check": 0.4000000000985706,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 6.608248392936389e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007403920409164731
+    },
+    "log10_eta_org_phase": 3.615276546587592,
+    "x_org_phase": [
+     0.3570864470924437,
+     0.6352943384710487,
+     0.005079476291005078,
+     0.002539738145502508
+    ],
+    "aw_check": 0.40000000000110564,
+    "tpd_min": 0.0,
+    "max_si": 7.821525926932082e-10,
+    "ln_aw_resid": 2.7640112421067897e-12,
+    "log10_eta": 3.615276546587592,
+    "solid_as": true,
+    "frac_as_dissolved": 0.02164595713297209,
+    "liquid_splits": false
+   }
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "oir": 7.63,
+   "rh": 0.45,
+   "s1": 2.6911098384233165,
+   "s2": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 3.0743894780376926,
+    "x_org_phase": [
+     0.37706951170333464,
+     0.5208807378233784,
+     0.06803316698219126,
+     0.03401658349109561
+    ],
+    "aw_check": 0.4500000000964198,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 4.905037487290542e-10
+   },
+   "s3": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.007389134250420091
+    },
+    "log10_eta_org_phase": 3.1950369215790184,
+    "x_org_phase": [
+     0.39212728708815053,
+     0.6000269086371783,
+     0.005230536183114114,
+     0.00261526809155703
+    ],
+    "aw_check": 0.4500000000010707,
+    "tpd_min": 0.0,
+    "max_si": 7.174732197245959e-10,
+    "ln_aw_resid": 2.379318964074173e-12,
+    "log10_eta": 3.1950369215790184,
+    "solid_as": true,
+    "frac_as_dissolved": 0.023599800149488773,
+    "liquid_splits": false
+   }
+  }
+ ],
+ "scores": [
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 6.036945574522405,
+   "sd": 0.5862197185197795,
+   "n_within_1": 0,
+   "n": 29,
+   "censored_shortfall": 4.72355534795383
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 2.1068559578026456,
+   "sd": 0.5189073803615917,
+   "n_within_1": 2,
+   "n": 29,
+   "censored_shortfall": 2.7574503917941247
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 2.110778405814195,
+   "sd": 0.5185167454944363,
+   "n_within_1": 2,
+   "n": 29,
+   "censored_shortfall": 2.774117408075428
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 5.73192047343491,
+   "sd": 0.6039694252434291,
+   "n_within_1": 0,
+   "n": 29,
+   "censored_shortfall": 4.27604113067301
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 2.5839215884170597,
+   "sd": 0.5674611335394241,
+   "n_within_1": 0,
+   "n": 29,
+   "censored_shortfall": 2.547166338363637
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 2.558413105130755,
+   "sd": 0.5563689895434878,
+   "n_within_1": 0,
+   "n": 29,
+   "censored_shortfall": 2.5876782804211826
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 3.061205496834031,
+   "sd": 0.8410508434346883,
+   "n_within_1": 0,
+   "n": 18,
+   "censored_shortfall": 2.3168567597798115
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 0.9976575354739112,
+   "sd": 0.698219324977375,
+   "n_within_1": 8,
+   "n": 18,
+   "censored_shortfall": 1.6355416500840279
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 0.9973917194961225,
+   "sd": 0.6971963431077262,
+   "n_within_1": 8,
+   "n": 18,
+   "censored_shortfall": 1.6494095491476384
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 3.2798799988452982,
+   "sd": 0.8642038375307542,
+   "n_within_1": 0,
+   "n": 18,
+   "censored_shortfall": 2.120012785519132
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 1.7439005020918512,
+   "sd": 0.7813615327408648,
+   "n_within_1": 6,
+   "n": 18,
+   "censored_shortfall": 1.4892861149833392
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 1.6475116632638496,
+   "sd": 0.7692648953292741,
+   "n_within_1": 6,
+   "n": 18,
+   "censored_shortfall": 1.5134692862529193
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 2.493543621040735,
+   "sd": 0.6331613003682232,
+   "n_within_1": 0,
+   "n": 10,
+   "censored_shortfall": 2.9447467657876683
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 1.4396961592677182,
+   "sd": 0.6511095838536526,
+   "n_within_1": 2,
+   "n": 10,
+   "censored_shortfall": 2.3396027494041007
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinonic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 1.4397197370343473,
+   "sd": 0.6515220745609379,
+   "n_within_1": 2,
+   "n": 10,
+   "censored_shortfall": 2.3466759265702173
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 2.9234024709290454,
+   "sd": 0.6332250989784944,
+   "n_within_1": 0,
+   "n": 10,
+   "censored_shortfall": 3.091895495819367
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 2.1615140220830433,
+   "sd": 0.6325216909657128,
+   "n_within_1": 1,
+   "n": 10,
+   "censored_shortfall": 2.599808081056033
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_mean",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 2.0674529317671184,
+   "sd": 0.6340791791677823,
+   "n_within_1": 1,
+   "n": 10,
+   "censored_shortfall": 2.578049231579115
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 6.686026844472702,
+   "sd": 0.5219147678093844,
+   "n_within_1": 0,
+   "n": 29,
+   "censored_shortfall": 5.998126361295494
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 2.5839215852539006,
+   "sd": 0.5674611335520822,
+   "n_within_1": 0,
+   "n": 29,
+   "censored_shortfall": 2.5471663375647178
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 2.5584131051440555,
+   "sd": 0.5563689895440446,
+   "n_within_1": 0,
+   "n": 29,
+   "censored_shortfall": 2.5876782804305893
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 4.818073867578831,
+   "sd": 0.6591245180159913,
+   "n_within_1": 0,
+   "n": 29,
+   "censored_shortfall": 3.5024101993249417
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 2.583921587861639,
+   "sd": 0.5674611337279678,
+   "n_within_1": 0,
+   "n": 29,
+   "censored_shortfall": 2.5471663374751063
+  },
+  {
+   "site": "Ansan",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 2.558413105124747,
+   "sd": 0.5563689895432345,
+   "n_within_1": 0,
+   "n": 29,
+   "censored_shortfall": 2.58767828041696
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 3.936763574956265,
+   "sd": 0.8596410045082319,
+   "n_within_1": 0,
+   "n": 18,
+   "censored_shortfall": 2.515558702937181
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 1.7439005026512049,
+   "sd": 0.781361532746334,
+   "n_within_1": 6,
+   "n": 18,
+   "censored_shortfall": 1.4892861154782522
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 1.647511663267576,
+   "sd": 0.7692648953294361,
+   "n_within_1": 6,
+   "n": 18,
+   "censored_shortfall": 1.5134692862555523
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 2.9723038228174548,
+   "sd": 0.8589685096613425,
+   "n_within_1": 0,
+   "n": 18,
+   "censored_shortfall": 1.962600025931661
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 1.7439005018323084,
+   "sd": 0.7813615327362194,
+   "n_within_1": 6,
+   "n": 18,
+   "censored_shortfall": 1.4892861147539755
+  },
+  {
+   "site": "Seoul",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 1.6475116632621865,
+   "sd": 0.769264895329202,
+   "n_within_1": 6,
+   "n": 18,
+   "censored_shortfall": 1.5134692862517558
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 3.7471327521452054,
+   "sd": 0.6337106535260726,
+   "n_within_1": 0,
+   "n": 10,
+   "censored_shortfall": 3.7530788849921737
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 2.161514022814284,
+   "sd": 0.6325216909647136,
+   "n_within_1": 1,
+   "n": 10,
+   "censored_shortfall": 2.5998080817631397
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_min",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 2.067452931771564,
+   "sd": 0.6340791791677628,
+   "n_within_1": 1,
+   "n": 10,
+   "censored_shortfall": 2.5780492315827113
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "scenario": "s1",
+   "n_grid_missing": 0,
+   "mean_offset": 2.420820293242293,
+   "sd": 0.6323000429644343,
+   "n_within_1": 0,
+   "n": 10,
+   "censored_shortfall": 2.7311980190443435
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "scenario": "s2",
+   "n_grid_missing": 0,
+   "mean_offset": 2.1615140212770734,
+   "sd": 0.6325216909645593,
+   "n_within_1": 1,
+   "n": 10,
+   "censored_shortfall": 2.5998080801438905
+  },
+  {
+   "site": "Beijing",
+   "proxy": "pinic acid",
+   "oir_label": "oir_max",
+   "scenario": "s3",
+   "n_grid_missing": 0,
+   "mean_offset": 2.067452931764085,
+   "sd": 0.6340791791677951,
+   "n_within_1": 1,
+   "n": 10,
+   "censored_shortfall": 2.578049231576646
+  }
+ ],
+ "path": [
+  {
+   "site": "Ansan",
+   "rh": 0.8,
+   "eq": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": -0.17126754851920584,
+    "x_org_phase": [
+     0.6171468697831252,
+     0.35421026255394056,
+     0.015601323086419526,
+     0.0025597785099052933,
+     0.010481766066609432
+    ],
+    "aw_check": 0.8000000000021895,
+    "tpd_min": 0.0,
+    "max_si": -0.42920341813886637,
+    "ln_aw_resid": 2.7368107780034734e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": -0.171267548519209,
+    "x_org_phase": [
+     0.6171468697831256,
+     0.35421026255394045,
+     0.01560132308641971,
+     0.002559778509905118,
+     0.010481766066609163
+    ],
+    "aw_check": 0.800000000002191,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 2.7385871348428736e-12
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.7,
+   "eq": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "ammonium_sulfate": 0.004140471889949897
+    },
+    "log10_eta_org_phase": 0.42917844942657474,
+    "x_org_phase": [
+     0.5404381680851603,
+     0.3927634667010065,
+     0.03479425044591363,
+     0.0027901356779944115,
+     0.0292139790899251
+    ],
+    "aw_check": 0.7000000000000267,
+    "tpd_min": 0.0,
+    "max_si": 7.791808864787697e-12,
+    "ln_aw_resid": 3.824718319833664e-14
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 0.486806299789057,
+    "x_org_phase": [
+     0.545624293181998,
+     0.40858129771815965,
+     0.02554453093884246,
+     0.00529465277784208,
+     0.014955225383157942
+    ],
+    "aw_check": 0.7000000000000245,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 3.5083047578154947e-14
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.6,
+   "eq": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "ammonium_sulfate": 0.005245486404820662
+    },
+    "log10_eta_org_phase": 1.069356774554751,
+    "x_org_phase": [
+     0.46308502207766894,
+     0.42194975103604093,
+     0.05862212518136949,
+     0.002279023476448871,
+     0.054064078228471944
+    ],
+    "aw_check": 0.6000000000000024,
+    "tpd_min": 0.0,
+    "max_si": 1.0662304372743847e-13,
+    "ln_aw_resid": 4.107825191113079e-15
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 1.1574051264976855,
+    "x_org_phase": [
+     0.4752362783922958,
+     0.4558022192946218,
+     0.03941893317448319,
+     0.009876364035883614,
+     0.01966620510271556
+    ],
+    "aw_check": 0.6000000000000001,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.1102230246251565e-16
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.5,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.004819045625464267,
+     "AS_2AN": 0.0010440902239246086
+    },
+    "log10_eta_org_phase": 1.8516634041338564,
+    "x_org_phase": [
+     0.397166385893834,
+     0.4884539682615529,
+     0.05811003814009788,
+     0.0018404304355826046,
+     0.054429177268932594
+    ],
+    "aw_check": 0.5000000000029262,
+    "tpd_min": 0.0,
+    "max_si": 1.5101582206966668e-09,
+    "ln_aw_resid": 5.852318629706588e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 0.0003675757424311307
+    },
+    "log10_eta_org_phase": 1.8654034034149676,
+    "x_org_phase": [
+     0.40446159854708374,
+     0.49912085637582865,
+     0.05747359414850747,
+     0.018529643219927065,
+     0.020414307708652924
+    ],
+    "aw_check": 0.500000000002938,
+    "tpd_min": 0.0,
+    "max_si": 5.270299752169194e-10,
+    "ln_aw_resid": 5.875855357828641e-12
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.45,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.004800351358984587,
+     "AS_2AN": 0.001066071327635248
+    },
+    "log10_eta_org_phase": 2.2464307336164024,
+    "x_org_phase": [
+     0.36395331710549683,
+     0.5220688028515831,
+     0.057833439488492816,
+     0.0016889989340651873,
+     0.054455441620362095
+    ],
+    "aw_check": 0.45000000000307216,
+    "tpd_min": 0.0,
+    "max_si": 1.7359820247975222e-09,
+    "ln_aw_resid": 6.826983423025013e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 0.0007361008762214463
+    },
+    "log10_eta_org_phase": 2.2382132390470404,
+    "x_org_phase": [
+     0.36886274593846163,
+     0.5200098168382423,
+     0.06859923244438923,
+     0.026071027665482128,
+     0.016457177113424582
+    ],
+    "aw_check": 0.4500000000030202,
+    "tpd_min": 0.0,
+    "max_si": 5.406173286814919e-10,
+    "ln_aw_resid": 6.711631250766459e-12
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.4,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.004784264860325552,
+     "AS_2AN": 0.0010847165506452548
+    },
+    "log10_eta_org_phase": 2.6461385943724935,
+    "x_org_phase": [
+     0.3300500779686199,
+     0.5559800825094364,
+     0.0577690008801117,
+     0.001568162238279561,
+     0.05463267640355243
+    ],
+    "aw_check": 0.40000000000320773,
+    "tpd_min": 0.0,
+    "max_si": 1.969451268735156e-09,
+    "ln_aw_resid": 8.019251929169968e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 0.0009374703725523424
+    },
+    "log10_eta_org_phase": 2.621713970861918,
+    "x_org_phase": [
+     0.3319640333890706,
+     0.538584973240829,
+     0.08179398413416984,
+     0.034136974898238796,
+     0.01352003433769188
+    ],
+    "aw_check": 0.4000000000030902,
+    "tpd_min": 0.0,
+    "max_si": 5.801386038228884e-10,
+    "ln_aw_resid": 7.725486916854152e-12
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.35,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.004770248263176618,
+     "AS_2AN": 0.0011007668834073585
+    },
+    "log10_eta_org_phase": 3.0530016077851596,
+    "x_org_phase": [
+     0.2951964620043168,
+     0.5904875978014229,
+     0.057893407466843405,
+     0.0014708747394262648,
+     0.054951657987990725
+    ],
+    "aw_check": 0.35000000000333276,
+    "tpd_min": 0.0,
+    "max_si": 2.209280758336263e-09,
+    "ln_aw_resid": 9.522382882209968e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 0.0010622329019474277
+    },
+    "log10_eta_org_phase": 3.018845982676343,
+    "x_org_phase": [
+     0.29402333377441564,
+     0.5561736595242421,
+     0.09610584796238505,
+     0.04240868922342748,
+     0.011288469515529653
+    ],
+    "aw_check": 0.35000000000315196,
+    "tpd_min": 0.0,
+    "max_si": 6.420259879291734e-10,
+    "ln_aw_resid": 9.00568508654942e-12
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.3,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.004757913317796637,
+     "AS_2AN": 0.0011147452141216268
+    },
+    "log10_eta_org_phase": 3.468977805578049,
+    "x_org_phase": [
+     0.2591367990971904,
+     0.6258688504879211,
+     0.05819333611052943,
+     0.0013923218061702841,
+     0.05540869249818872
+    ],
+    "aw_check": 0.30000000000344873,
+    "tpd_min": 0.0,
+    "max_si": 2.454034309096187e-09,
+    "ln_aw_resid": 1.1495915330783646e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.001114745214121664,
+     "ammonium_sulfate": 0.004757913317796614
+    },
+    "log10_eta_org_phase": 3.4689778055780405,
+    "x_org_phase": [
+     0.25913679909719395,
+     0.6258688504879336,
+     0.05819333611052138,
+     0.0013923218061697297,
+     0.055408692498181214
+    ],
+    "aw_check": 0.30000000000344995,
+    "tpd_min": 0.0,
+    "max_si": 2.453346858999339e-09,
+    "ln_aw_resid": 1.1499912133672296e-11
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.25,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.004746971282320863,
+     "AS_2AN": 0.001127032811352955
+    },
+    "log10_eta_org_phase": 3.895828477392233,
+    "x_org_phase": [
+     0.22160480984453537,
+     0.6623985755607948,
+     0.05866287870543255,
+     0.0013291428161952615,
+     0.056004593073041946
+    ],
+    "aw_check": 0.25000000000355727,
+    "tpd_min": 0.0,
+    "max_si": 2.702003953913845e-09,
+    "ln_aw_resid": 1.4229062372805856e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0011270328113529937,
+     "ammonium_sulfate": 0.004746971282320835
+    },
+    "log10_eta_org_phase": 3.895828477392227,
+    "x_org_phase": [
+     0.22160480984453834,
+     0.6623985755608098,
+     0.05866287870542368,
+     0.0013291428161946778,
+     0.05600459307303357
+    ],
+    "aw_check": 0.2500000000035576,
+    "tpd_min": 0.0,
+    "max_si": 2.701257884041297e-09,
+    "ln_aw_resid": 1.4230394640435406e-11
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.2,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.004737202390505611,
+     "AS_2AN": 0.001137914881212566
+    },
+    "log10_eta_org_phase": 4.335046985632734,
+    "x_org_phase": [
+     0.18231022773863204,
+     0.7003642979624494,
+     0.059302225364813436,
+     0.0012789764307075406,
+     0.05674427250339768
+    ],
+    "aw_check": 0.2000000000036575,
+    "tpd_min": 0.0,
+    "max_si": 2.95128721461424e-09,
+    "ln_aw_resid": 1.8287371617020654e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0011379148812126053,
+     "ammonium_sulfate": 0.004737202390505589
+    },
+    "log10_eta_org_phase": 4.335046985632727,
+    "x_org_phase": [
+     0.1823102277386347,
+     0.7003642979624659,
+     0.059302225364803486,
+     0.0012789764307069437,
+     0.05674427250338883
+    ],
+    "aw_check": 0.2000000000036578,
+    "tpd_min": 0.0,
+    "max_si": 2.950469202289696e-09,
+    "ln_aw_resid": 1.828892592925513e-11
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.15,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.004728436397142275,
+     "AS_2AN": 0.0011476090116098617
+    },
+    "log10_eta_org_phase": 4.7875117614936835,
+    "x_org_phase": [
+     0.14092493329331773,
+     0.7400809502189664,
+     0.06011715167194877,
+     0.0012401868561814657,
+     0.05763677795958569
+    ],
+    "aw_check": 0.15000000000375013,
+    "tpd_min": 0.0,
+    "max_si": 3.1996885141438725e-09,
+    "ln_aw_resid": 2.5000890246928975e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0011476090116099042,
+     "ammonium_sulfate": 0.0047284363971422496
+    },
+    "log10_eta_org_phase": 4.78751176149367,
+    "x_org_phase": [
+     0.1409249332933202,
+     0.7400809502189851,
+     0.06011715167193813,
+     0.001240186856180817,
+     0.05763677795957566
+    ],
+    "aw_check": 0.15000000000375047,
+    "tpd_min": 0.0,
+    "max_si": 3.1987932302968147e-09,
+    "ln_aw_resid": 2.5003110692978225e-11
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.1,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.00472053975597379,
+     "AS_2AN": 0.00115628358540652
+    },
+    "log10_eta_org_phase": 5.2523060241307515,
+    "x_org_phase": [
+     0.09706670342728788,
+     0.7819067591938338,
+     0.06111911861275633,
+     0.0012116998466343322,
+     0.058695718919487716
+    ],
+    "aw_check": 0.10000000000383505,
+    "tpd_min": 0.0,
+    "max_si": 3.4446907548613126e-09,
+    "ln_aw_resid": 3.835021189502186e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0011562835854065656,
+     "ammonium_sulfate": 0.004720539755973756
+    },
+    "log10_eta_org_phase": 5.252306024130738,
+    "x_org_phase": [
+     0.09706670342728978,
+     0.7819067591938555,
+     0.061119118612744605,
+     0.0012116998466336418,
+     0.05869571891947643
+    ],
+    "aw_check": 0.1000000000038354,
+    "tpd_min": 0.0,
+    "max_si": 3.443715534956482e-09,
+    "ln_aw_resid": 3.835376460870066e-11
+   }
+  },
+  {
+   "site": "Ansan",
+   "rh": 0.05,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.004713406975071361,
+     "AS_2AN": 0.0011640700048930728
+    },
+    "log10_eta_org_phase": 5.722066437279773,
+    "x_org_phase": [
+     0.050278447062313665,
+     0.8262625638401225,
+     0.06232595050914684,
+     0.001192911920729018,
+     0.05994012666768791
+    ],
+    "aw_check": 0.050000000003912325,
+    "tpd_min": 0.0,
+    "max_si": 3.683466864856655e-09,
+    "ln_aw_resid": 7.824629832953178e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.001164070004893119,
+     "ammonium_sulfate": 0.004713406975071331
+    },
+    "log10_eta_org_phase": 5.722066437279764,
+    "x_org_phase": [
+     0.0502784470623147,
+     0.8262625638401474,
+     0.062325950509133594,
+     0.0011929119207283053,
+     0.05994012666767604
+    ],
+    "aw_check": 0.0500000000039123,
+    "tpd_min": 0.0,
+    "max_si": 3.6824099325372117e-09,
+    "ln_aw_resid": 7.824585424032193e-11
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.8,
+   "eq": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 0.326472900539619,
+    "x_org_phase": [
+     0.6199841985382074,
+     0.34586778573070515,
+     0.018081151057287047,
+     0.00201428638348662,
+     0.01405257829031374
+    ],
+    "aw_check": 0.8000000000011483,
+    "tpd_min": 0.0,
+    "max_si": -0.5275923901113182,
+    "ln_aw_resid": 1.4354073485378649e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 0.3264729005396152,
+    "x_org_phase": [
+     0.6199841985382075,
+     0.3458677857307051,
+     0.018081151057286995,
+     0.0020142863834866124,
+     0.014052578290313715
+    ],
+    "aw_check": 0.8000000000011483,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.4354073485378649e-12
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.7,
+   "eq": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "ammonium_sulfate": 0.003044316982237519
+    },
+    "log10_eta_org_phase": 1.0079972147199427,
+    "x_org_phase": [
+     0.5441694354498048,
+     0.38669605745602,
+     0.035831473958889415,
+     0.002528440823603525,
+     0.03077459231168237
+    ],
+    "aw_check": 0.7000000000000148,
+    "tpd_min": 0.0,
+    "max_si": 4.500871897406e-12,
+    "ln_aw_resid": 2.1316282072803006e-14
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 1.0621808251762488,
+    "x_org_phase": [
+     0.5482003250860246,
+     0.3989120880913282,
+     0.028566955806095463,
+     0.004246324789543672,
+     0.02007430622700806
+    ],
+    "aw_check": 0.7000000000000126,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.8041124150158794e-14
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.6,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0037333606020798203,
+     "AS_2AN": 0.0012572226654144697
+    },
+    "log10_eta_org_phase": 1.7657014136064897,
+    "x_org_phase": [
+     0.4709676154467005,
+     0.42951356639174837,
+     0.05077214074590515,
+     0.0020254633302594425,
+     0.04672121408538632
+    ],
+    "aw_check": 0.6000000000014061,
+    "tpd_min": 0.0,
+    "max_si": 6.798757112846943e-10,
+    "ln_aw_resid": 2.3434587603787804e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 2.8645882089465504e-05
+    },
+    "log10_eta_org_phase": 1.8172881280531472,
+    "x_org_phase": [
+     0.47777352684248575,
+     0.4456873972452382,
+     0.042286029880399076,
+     0.008032983848522092,
+     0.026220062183354834
+    ],
+    "aw_check": 0.6,
+    "tpd_min": 0.0,
+    "max_si": 3.774758283725532e-14,
+    "ln_aw_resid": 3.3306690738754696e-16
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.5,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0036379159866886893,
+     "AS_2AN": 0.0013739817301485517
+    },
+    "log10_eta_org_phase": 2.6400987014158455,
+    "x_org_phase": [
+     0.4058033806758375,
+     0.4967635475980574,
+     0.049533228223963395,
+     0.0016333847218217331,
+     0.04626645878032
+    ],
+    "aw_check": 0.5000000000015731,
+    "tpd_min": 0.0,
+    "max_si": 9.40760358503212e-10,
+    "ln_aw_resid": 3.1461500071827686e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 0.0014652991149945885
+    },
+    "log10_eta_org_phase": 2.636854643857524,
+    "x_org_phase": [
+     0.4105416466184313,
+     0.49681058196739103,
+     0.05650536391202666,
+     0.02036295640987548,
+     0.015779451092275684
+    ],
+    "aw_check": 0.5000000000015558,
+    "tpd_min": 0.0,
+    "max_si": 3.152913485848785e-10,
+    "ln_aw_resid": 3.657407710022653e-12
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.45,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.003600902715029337,
+     "AS_2AN": 0.00141787037172479
+    },
+    "log10_eta_org_phase": 3.083270499016129,
+    "x_org_phase": [
+     0.37258216767399704,
+     0.5303637367682535,
+     0.04927685852486429,
+     0.0014996214919789932,
+     0.0462776155409062
+    ],
+    "aw_check": 0.45000000000164625,
+    "tpd_min": 0.0,
+    "max_si": 1.0794085625320804e-09,
+    "ln_aw_resid": 3.658295888442353e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 0.0016609725263357176
+    },
+    "log10_eta_org_phase": 3.054344775974212,
+    "x_org_phase": [
+     0.3744502569824122,
+     0.5166129138165463,
+     0.06834952829435403,
+     0.027762227387666653,
+     0.01282507351902072
+    ],
+    "aw_check": 0.4500000000015968,
+    "tpd_min": 0.0,
+    "max_si": 3.3283331646316583e-10,
+    "ln_aw_resid": 5.17719200843203e-12
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.4,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0035689233772688567,
+     "AS_2AN": 0.0014552114513843482
+    },
+    "log10_eta_org_phase": 3.534509322996623,
+    "x_org_phase": [
+     0.3385467370127069,
+     0.5644216319984533,
+     0.04921242453195563,
+     0.0013932180750714613,
+     0.04642598838181262
+    ],
+    "aw_check": 0.40000000000171415,
+    "tpd_min": 0.0,
+    "max_si": 1.2226006873561346e-09,
+    "ln_aw_resid": 4.285238830448179e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 0.0017786880609211252
+    },
+    "log10_eta_org_phase": 3.48672719138378,
+    "x_org_phase": [
+     0.337141702992497,
+     0.534649484100942,
+     0.08194316291984736,
+     0.035677512933133725,
+     0.010588137053579905
+    ],
+    "aw_check": 0.4000000000016315,
+    "tpd_min": 0.0,
+    "max_si": 3.6534553160549876e-10,
+    "ln_aw_resid": 7.28495042068289e-12
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.35,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.003540980384559909,
+     "AS_2AN": 0.0014874185561177086
+    },
+    "log10_eta_org_phase": 3.9964059136846717,
+    "x_org_phase": [
+     0.303430772338703,
+     0.5992367124049774,
+     0.049320260168724026,
+     0.001308005081128638,
+     0.046704250006466726
+    ],
+    "aw_check": 0.3500000000017769,
+    "tpd_min": 0.0,
+    "max_si": 1.3693890466015546e-09,
+    "ln_aw_resid": 5.077049891610841e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 0.0018550160627325764
+    },
+    "log10_eta_org_phase": 3.937719844082593,
+    "x_org_phase": [
+     0.2988161837536629,
+     0.5520493176724088,
+     0.09646491201709971,
+     0.04379532546027115,
+     0.008874261096557402
+    ],
+    "aw_check": 0.35000000000166337,
+    "tpd_min": 0.0,
+    "max_si": 4.627431771098145e-10,
+    "ln_aw_resid": 1.0400791339293392e-11
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.3,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0035163436411732945,
+     "AS_2AN": 0.0015154995945982344
+    },
+    "log10_eta_org_phase": 4.47141645112066,
+    "x_org_phase": [
+     0.26696349830541394,
+     0.635097039575789,
+     0.04958961218480014,
+     0.0012397622508032483,
+     0.047110087683193747
+    ],
+    "aw_check": 0.3000000000018347,
+    "tpd_min": 0.0,
+    "max_si": 1.518726477911514e-09,
+    "ln_aw_resid": 6.115774553450137e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0015154995945982357,
+     "ammonium_sulfate": 0.0035163436411732966
+    },
+    "log10_eta_org_phase": 4.471416451120659,
+    "x_org_phase": [
+     0.2669634983054141,
+     0.635097039575789,
+     0.049589612184800125,
+     0.0012397622508032423,
+     0.0471100876831936
+    ],
+    "aw_check": 0.300000000001835,
+    "tpd_min": 0.0,
+    "max_si": 1.5187255897330942e-09,
+    "ln_aw_resid": 6.1168847764747625e-12
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.25,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0034944646583299453,
+     "AS_2AN": 0.0015401949045023336
+    },
+    "log10_eta_org_phase": 4.96195560997817,
+    "x_org_phase": [
+     0.22885441929334785,
+     0.6722979924035944,
+     0.050016573733376056,
+     0.0011855591636947313,
+     0.047645455405986845
+    ],
+    "aw_check": 0.2500000000018879,
+    "tpd_min": 0.0,
+    "max_si": 1.6694174931330963e-09,
+    "ln_aw_resid": 7.55151496889539e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.001540194904502335,
+     "ammonium_sulfate": 0.0034944646583299458
+    },
+    "log10_eta_org_phase": 4.961955609978169,
+    "x_org_phase": [
+     0.228854419293348,
+     0.6722979924035946,
+     0.05001657373337608,
+     0.0011855591636947221,
+     0.04764545540598661
+    ],
+    "aw_check": 0.2500000000018882,
+    "tpd_min": 0.0,
+    "max_si": 1.6694157167762569e-09,
+    "ln_aw_resid": 7.55284723652494e-12
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.2,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.003474923076920232,
+     "AS_2AN": 0.001562060874059743
+    },
+    "log10_eta_org_phase": 5.470390615380926,
+    "x_org_phase": [
+     0.18877841597152378,
+     0.7111587432450969,
+     0.050603104289482864,
+     0.0011433677955864224,
+     0.04831636869831002
+    ],
+    "aw_check": 0.20000000000193688,
+    "tpd_min": 0.0,
+    "max_si": 1.8200494444897686e-09,
+    "ln_aw_resid": 9.684253399200315e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0015620608740597424,
+     "ammonium_sulfate": 0.0034749230769202362
+    },
+    "log10_eta_org_phase": 5.470390615380927,
+    "x_org_phase": [
+     0.1887784159715239,
+     0.7111587432450968,
+     0.05060310428948293,
+     0.0011433677955864257,
+     0.04831636869831002
+    ],
+    "aw_check": 0.20000000000193696,
+    "tpd_min": 0.0,
+    "max_si": 1.8200534412926572e-09,
+    "ln_aw_resid": 9.684697488410166e-12
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.15,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0034573920556142603,
+     "AS_2AN": 0.001581522753522148
+    },
+    "log10_eta_org_phase": 5.99881440260586,
+    "x_org_phase": [
+     0.14635889302683097,
+     0.7520393476035542,
+     0.05135679566324231,
+     0.001111831956870164,
+     0.04913313174950224
+    ],
+    "aw_check": 0.15000000000198155,
+    "tpd_min": 0.0,
+    "max_si": 1.9690560293383896e-09,
+    "ln_aw_resid": 1.3210321725409813e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0015815227535221498,
+     "ammonium_sulfate": 0.0034573920556142633
+    },
+    "log10_eta_org_phase": 5.998814402605867,
+    "x_org_phase": [
+     0.14635889302683086,
+     0.7520393476035547,
+     0.051356795663242354,
+     0.0011118319568701504,
+     0.049133131749502
+    ],
+    "aw_check": 0.15000000000198152,
+    "tpd_min": 0.0,
+    "max_si": 1.9690507002678714e-09,
+    "ln_aw_resid": 1.3210099680804888e-11
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.1,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.003441615259139572,
+     "AS_2AN": 0.00159890903810302
+    },
+    "log10_eta_org_phase": 6.548088136916496,
+    "x_org_phase": [
+     0.10114661629784664,
+     0.7953609809987685,
+     0.05229126921807238,
+     0.0010901357327600025,
+     0.05011099775255251
+    ],
+    "aw_check": 0.10000000000202156,
+    "tpd_min": 0.0,
+    "max_si": 2.1146013828854393e-09,
+    "ln_aw_resid": 2.02153849215847e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0015989090381030204,
+     "ammonium_sulfate": 0.003441615259139577
+    },
+    "log10_eta_org_phase": 6.548088136916492,
+    "x_org_phase": [
+     0.10114661629784685,
+     0.7953609809987684,
+     0.0522912692180724,
+     0.0010901357327599938,
+     0.05011099775255236
+    ],
+    "aw_check": 0.10000000000202183,
+    "tpd_min": 0.0,
+    "max_si": 2.114601826974649e-09,
+    "ln_aw_resid": 2.02180494568438e-11
+   }
+  },
+  {
+   "site": "Seoul",
+   "rh": 0.05,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0034273913751397362,
+     "AS_2AN": 0.0016144742158157477
+    },
+    "log10_eta_org_phase": 7.113541565131109,
+    "x_org_phase": [
+     0.05259113059973704,
+     0.8416323206427674,
+     0.05342724581078436,
+     0.0010779428640731938,
+     0.051271360082637954
+    ],
+    "aw_check": 0.05000000000205745,
+    "tpd_min": 0.0,
+    "max_si": 2.2545716404920313e-09,
+    "ln_aw_resid": 4.114886209549695e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0016144742158157475,
+     "ammonium_sulfate": 0.0034273913751397427
+    },
+    "log10_eta_org_phase": 7.113541565131109,
+    "x_org_phase": [
+     0.05259113059973699,
+     0.8416323206427677,
+     0.05342724581078433,
+     0.0010779428640731873,
+     0.051271360082637905
+    ],
+    "aw_check": 0.050000000002057364,
+    "tpd_min": 0.0,
+    "max_si": 2.2545676436891426e-09,
+    "ln_aw_resid": 4.114708573865755e-11
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.8,
+   "eq": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 0.2911707578711635,
+    "x_org_phase": [
+     0.6185864481788137,
+     0.3396914520249839,
+     0.021593344751468825,
+     0.00146458970673525,
+     0.018664165337998258
+    ],
+    "aw_check": 0.8000000000008843,
+    "tpd_min": 0.0,
+    "max_si": -0.8379804955727632,
+    "ln_aw_resid": 1.1053935544680371e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 0.2911707578711712,
+    "x_org_phase": [
+     0.6185864481788143,
+     0.3396914520249835,
+     0.021593344751468794,
+     0.0014645897067352546,
+     0.018664165337998265
+    ],
+    "aw_check": 0.800000000000885,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.106226221736506e-12
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.7,
+   "eq": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "ammonium_sulfate": 0.0011701651084307122
+    },
+    "log10_eta_org_phase": 1.0079972147200007,
+    "x_org_phase": [
+     0.5441694354498047,
+     0.38669605745603125,
+     0.0358314739588825,
+     0.0025284408236008636,
+     0.030774592311680667
+    ],
+    "aw_check": 0.7000000000000121,
+    "tpd_min": 0.0,
+    "max_si": 3.5236535911309375e-12,
+    "ln_aw_resid": 1.7263968032921184e-14
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {},
+    "log10_eta_org_phase": 1.0290369160984227,
+    "x_org_phase": [
+     0.5456963192125701,
+     0.39143285519381327,
+     0.03300308846237281,
+     0.0031353513311290597,
+     0.02673238580011464
+    ],
+    "aw_check": 0.7000000000000101,
+    "tpd_min": 0.0,
+    "max_si": -Infinity,
+    "ln_aw_resid": 1.4432899320127035e-14
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.6,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.002167903786207835,
+     "AS_2AN": 0.0016924929207741246
+    },
+    "log10_eta_org_phase": 1.765701413613654,
+    "x_org_phase": [
+     0.47096761544679294,
+     0.42951356639324606,
+     0.05077214074497503,
+     0.0020254633299891574,
+     0.046721214084996736
+    ],
+    "aw_check": 0.600000000001101,
+    "tpd_min": 0.0,
+    "max_si": 5.324078955482037e-10,
+    "ln_aw_resid": 1.8350876374029212e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 0.0016355967448940599
+    },
+    "log10_eta_org_phase": 1.8172881280531579,
+    "x_org_phase": [
+     0.4777735268424855,
+     0.4456873972452388,
+     0.04228602988039889,
+     0.00803298384852194,
+     0.026220062183354976
+    ],
+    "aw_check": 0.5999999999999994,
+    "tpd_min": 0.0,
+    "max_si": 2.398081733190338e-14,
+    "ln_aw_resid": 8.881784197001252e-16
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.5,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0020178703440283945,
+     "AS_2AN": 0.0018760314505893436
+    },
+    "log10_eta_org_phase": 2.6400987014220636,
+    "x_org_phase": [
+     0.405803380675972,
+     0.4967635475997531,
+     0.04953322822289543,
+     0.0016333847215158949,
+     0.04626645877986366
+    ],
+    "aw_check": 0.5000000000012319,
+    "tpd_min": 0.0,
+    "max_si": 7.367164656102432e-10,
+    "ln_aw_resid": 2.4638069362481474e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 0.0025383282191022826
+    },
+    "log10_eta_org_phase": 2.63685464390463,
+    "x_org_phase": [
+     0.41054164662111886,
+     0.4968105819862064,
+     0.05650536389661134,
+     0.020362956400548058,
+     0.01577945109551521
+    ],
+    "aw_check": 0.5000000000012195,
+    "tpd_min": 0.0,
+    "max_si": 1.094595081241323e-09,
+    "ln_aw_resid": 2.8512192606910958e-11
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.45,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0019596876112401755,
+     "AS_2AN": 0.0019450218691820175
+    },
+    "log10_eta_org_phase": 3.083270499021904,
+    "x_org_phase": [
+     0.3725821676741361,
+     0.5303637367700645,
+     0.049276858523727124,
+     0.0014996214916550296,
+     0.04627761554041709
+    ],
+    "aw_check": 0.4500000000012897,
+    "tpd_min": 0.0,
+    "max_si": 8.453069355596199e-10,
+    "ln_aw_resid": 2.8660407380698416e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 2,
+    "solids": {
+     "AS_2AN": 0.0026745724202774804
+    },
+    "log10_eta_org_phase": 3.0543447760047497,
+    "x_org_phase": [
+     0.3744502569828512,
+     0.5166129138250212,
+     0.06834952828886341,
+     0.02776222738559908,
+     0.012825073517665219
+    ],
+    "aw_check": 0.4500000000000136,
+    "tpd_min": 0.0,
+    "max_si": 1.922746406535225e-10,
+    "ln_aw_resid": 4.625633209798252e-12
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.4,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0019094179328181561,
+     "AS_2AN": 0.002003719897279802
+    },
+    "log10_eta_org_phase": 3.534509323001961,
+    "x_org_phase": [
+     0.33854673701284,
+     0.564421632000392,
+     0.049212424530748526,
+     0.001393218074728952,
+     0.046425988381290646
+    ],
+    "aw_check": 0.4000000000013425,
+    "tpd_min": 0.0,
+    "max_si": 9.5744168149281e-10,
+    "ln_aw_resid": 3.3562042034418482e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0027107223955425324
+    },
+    "log10_eta_org_phase": 3.510224569803249,
+    "x_org_phase": [
+     0.3393297342358966,
+     0.5482209080209135,
+     0.07094541866738453,
+     0.029441479591579053,
+     0.012062459484226335
+    ],
+    "aw_check": 0.4000000000013007,
+    "tpd_min": 0.0,
+    "max_si": 2.8286395448162693e-10,
+    "ln_aw_resid": 3.251732216824621e-12
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.35,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.001865493156509509,
+     "AS_2AN": 0.002054347612274207
+    },
+    "log10_eta_org_phase": 3.9964059136895482,
+    "x_org_phase": [
+     0.30343077233881927,
+     0.5992367124070567,
+     0.04932026016744561,
+     0.0013080050807670104,
+     0.04670425000591161
+    ],
+    "aw_check": 0.3500000000013918,
+    "tpd_min": 0.0,
+    "max_si": 1.0723821830538327e-09,
+    "ln_aw_resid": 3.976818874207311e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0027356218676370236
+    },
+    "log10_eta_org_phase": 3.979329348014504,
+    "x_org_phase": [
+     0.30341313992412844,
+     0.5816086202564043,
+     0.07279784540662707,
+     0.030617450993786675,
+     0.011562943419053614
+    ],
+    "aw_check": 0.35000000000135023,
+    "tpd_min": 0.0,
+    "max_si": 3.0526159378041484e-10,
+    "ln_aw_resid": 3.858025010572419e-12
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.3,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.001826765613847837,
+     "AS_2AN": 0.0020984893885906157
+    },
+    "log10_eta_org_phase": 4.4714164511251155,
+    "x_org_phase": [
+     0.2669634983055004,
+     0.6350970395780241,
+     0.0495896121834486,
+     0.0012397622504217855,
+     0.04711008768260507
+    ],
+    "aw_check": 0.3000000000014369,
+    "tpd_min": 0.0,
+    "max_si": 1.1893224183268103e-09,
+    "ln_aw_resid": 4.78972417283785e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.002756477496779065
+    },
+    "log10_eta_org_phase": 4.461204070763078,
+    "x_org_phase": [
+     0.2662563680103676,
+     0.6158308643317232,
+     0.07489225154203837,
+     0.03187173542616738,
+     0.01114878068970349
+    ],
+    "aw_check": 0.3000000000013971,
+    "tpd_min": 0.0,
+    "max_si": 3.276827698073248e-10,
+    "ln_aw_resid": 4.657163543697607e-12
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.25,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.001792373112040144,
+     "AS_2AN": 0.0021373089944469676
+    },
+    "log10_eta_org_phase": 4.961955609982231,
+    "x_org_phase": [
+     0.22885441929339123,
+     0.6722979924060031,
+     0.050016573731949135,
+     0.0011855591632925764,
+     0.047645455405364016
+    ],
+    "aw_check": 0.2500000000014785,
+    "tpd_min": 0.0,
+    "max_si": 1.3073302440602674e-09,
+    "ln_aw_resid": 5.913936007573284e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.002774126837946506
+    },
+    "log10_eta_org_phase": 4.957698287835736,
+    "x_org_phase": [
+     0.22759755649720181,
+     0.651154210675431,
+     0.07722919886984758,
+     0.033210164912327866,
+     0.010808869045191752
+    ],
+    "aw_check": 0.25000000000144024,
+    "tpd_min": 0.0,
+    "max_si": 3.5008884680109986e-10,
+    "ln_aw_resid": 5.760947274779937e-12
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.2,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0017616548707594336,
+     "AS_2AN": 0.002171681040118064
+    },
+    "log10_eta_org_phase": 5.47039061538469,
+    "x_org_phase": [
+     0.18877841597150774,
+     0.7111587432476995,
+     0.05060310428797765,
+     0.0011433677951625443,
+     0.048316368697652594
+    ],
+    "aw_check": 0.200000000001517,
+    "tpd_min": 0.0,
+    "max_si": 1.4253007663000972e-09,
+    "ln_aw_resid": 7.584821659634144e-12
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0027891866363097804
+    },
+    "log10_eta_org_phase": 5.470318954512571,
+    "x_org_phase": [
+     0.18714956561618024,
+     0.6878576363278759,
+     0.07981675550296059,
+     0.03464071294997728,
+     0.01053532960300591
+    ],
+    "aw_check": 0.2000000000014803,
+    "tpd_min": 0.0,
+    "max_si": 3.7241543182631176e-10,
+    "ln_aw_resid": 7.401412815966069e-12
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.15,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0017340971142461071,
+     "AS_2AN": 0.002202273994524725
+    },
+    "log10_eta_org_phase": 5.99881440260948,
+    "x_org_phase": [
+     0.14635889302673624,
+     0.7520393476063764,
+     0.05135679566165527,
+     0.0011118319564233001,
+     0.04913313174880879
+    ],
+    "aw_check": 0.1500000000015516,
+    "tpd_min": 0.0,
+    "max_si": 1.541970551244276e-09,
+    "ln_aw_resid": 1.0343947920432583e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0028021202284624824
+    },
+    "log10_eta_org_phase": 5.999861951951982,
+    "x_org_phase": [
+     0.14458654752106878,
+     0.7262465462481682,
+     0.08267032922538195,
+     0.0361737522200007,
+     0.010322824785380427
+    ],
+    "aw_check": 0.15000000000151711,
+    "tpd_min": 0.0,
+    "max_si": 3.945888060741254e-10,
+    "ln_aw_resid": 1.0114131754335176e-11
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.1,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0017092968982049866,
+     "AS_2AN": 0.0022296042332363157
+    },
+    "log10_eta_org_phase": 6.54808813692016,
+    "x_org_phase": [
+     0.10114661629765012,
+     0.7953609810018394,
+     0.052291269216399566,
+     0.0010901357322886849,
+     0.05011099775182222
+    ],
+    "aw_check": 0.10000000000158334,
+    "tpd_min": 0.0,
+    "max_si": 1.6559584814501704e-09,
+    "ln_aw_resid": 1.5833112598784282e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0028132810188694563
+    },
+    "log10_eta_org_phase": 6.545350072368731,
+    "x_org_phase": [
+     0.09952805058713206,
+     0.7666680582880858,
+     0.08581320296534124,
+     0.03782251480590018,
+     0.010168173353540748
+    ],
+    "aw_check": 0.10000000000155104,
+    "tpd_min": 0.0,
+    "max_si": 4.164992795097078e-10,
+    "ln_aw_resid": 1.5510259743223287e-11
+   }
+  },
+  {
+   "site": "Beijing",
+   "rh": 0.05,
+   "eq": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "ammonium_sulfate": 0.0016869377711980786,
+     "AS_2AN": 0.0022540717967630946
+    },
+    "log10_eta_org_phase": 7.113541565135229,
+    "x_org_phase": [
+     0.0525911305994089,
+     0.8416323206461251,
+     0.05342724580902075,
+     0.0010779428635756532,
+     0.05127136008186954
+    ],
+    "aw_check": 0.050000000001611165,
+    "tpd_min": 0.0,
+    "max_si": 1.7655756856527205e-09,
+    "ln_aw_resid": 3.2223113066720543e-11
+   },
+   "dry": {
+    "status": "converged",
+    "n_phases": 1,
+    "solids": {
+     "AS_2AN": 0.0028229412981276313
+    },
+    "log10_eta_org_phase": 7.100693696648818,
+    "x_org_phase": [
+     0.051518611701180876,
+     0.8095295950585285,
+     0.08927779925271334,
+     0.03960380526513611,
+     0.010070188722440946
+    ],
+    "aw_check": 0.05000000000158205,
+    "tpd_min": 0.0,
+    "max_si": 4.3800785221037586e-10,
+    "ln_aw_resid": 3.164091211260711e-11
+   }
+  }
+ ],
+ "path_scores": [
+  {
+   "site": "Ansan",
+   "path": "eq",
+   "mean_offset": 2.558172757259791,
+   "sd": 0.5694027512611533,
+   "n_within_1": 0,
+   "n": 29
+  },
+  {
+   "site": "Ansan",
+   "path": "dry",
+   "mean_offset": 2.56839912736677,
+   "sd": 0.574699236069951,
+   "n_within_1": 0,
+   "n": 29
+  },
+  {
+   "site": "Seoul",
+   "path": "eq",
+   "mean_offset": 1.7019112351521462,
+   "sd": 0.7871052462841515,
+   "n_within_1": 6,
+   "n": 18
+  },
+  {
+   "site": "Seoul",
+   "path": "dry",
+   "mean_offset": 1.7321888302771309,
+   "sd": 0.8026314779265092,
+   "n_within_1": 6,
+   "n": 18
+  },
+  {
+   "site": "Beijing",
+   "path": "eq",
+   "mean_offset": 2.1159901217625943,
+   "sd": 0.632850618686755,
+   "n_within_1": 1,
+   "n": 10
+  },
+  {
+   "site": "Beijing",
+   "path": "dry",
+   "mean_offset": 2.132182937487258,
+   "sd": 0.6326559162994412,
+   "n_within_1": 1,
+   "n": 10
+  }
+ ],
+ "proxy_tg": {
+  "pinonic acid": 267.76865495112895,
+  "pinic acid": 270.96656051725375
+ },
+ "solver": "aiomfac_py.phase_equilibrium",
+ "sle_solids": [
+  "ammonium_nitrate",
+  "ammonium_sulfate",
+  "AS_2AN",
+  "AS_3AN"
+ ]
+}

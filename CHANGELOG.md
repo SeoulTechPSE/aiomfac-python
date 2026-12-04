@@ -1,6 +1,15 @@
 # Changelog
 
-## Unreleased
+## v1.4.0 (2026-12)
+
+First release from `main` since v1.3.0. It contains the viscosity fixes released on the maintenance line as v1.3.1
+(Zenodo 10.5281/zenodo.24246022) and v1.3.2 (10.5281/zenodo.24246997), and the later work on `main`: phase diagrams and
+ZPF tracing, `aiomfac-diagram`, near-critical liquids, ammonium sulfate-nitrate double salts, solver speed-ups. The
+folder `papers/paper1_viscosity/` holds the material of the paper "Evaluating a structure-based viscosity pipeline for
+organic aerosol" (Yoo, in preparation), with notebooks 01-15 rerun with this code (notebook 15, new: organic-inorganic
+mixing rule for the organic-rich liquid of ambient particles). Compared with v1.3.2, its results differ only in the
+deliquescence RH of the ammonium sulfate-nitrate mixtures (double salts; notebook 06) and in onset RHs of notebook 11
+(at most 0.01). The ambient PM2.5 point values are still not included.
 
 - Fix: `sr_terms` cached psi and the residual reference per temperature only (since the speed-up of the AIOMFAC
   terms), so an in-place change of `parA` (parameter-sensitivity analyses) silently kept the old values. The cache is
